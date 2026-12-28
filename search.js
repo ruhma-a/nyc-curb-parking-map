@@ -380,12 +380,11 @@
     input.focus();
   });
 
-  // Recolour results when the time changes; index.html's own handlers run first
+  // Recolour results when the day or time changes
   function restyle() {
     if (curbLayer) curbLayer.setStyle(feature => ({ ...styleCurbLine(feature), renderer }));
   }
-  document.getElementById('time-slider').addEventListener('input', restyle);
-  document.querySelectorAll('.preset-btn').forEach(button => button.addEventListener('click', restyle));
+  document.addEventListener('parkingtimechange', restyle);
 
   fetch('zones/street_index.json')
     .then(response => {
