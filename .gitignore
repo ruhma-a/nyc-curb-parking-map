@@ -6,3 +6,4 @@ __pycache__/
 *.code-workspace
 *.gdb/
 *.gdb
+.pytest_cache/

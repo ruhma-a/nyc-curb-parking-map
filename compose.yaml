@@ -1,0 +1,33 @@
+# docker compose up --build, then open http://localhost:8000/docs
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: curb
+      POSTGRES_PASSWORD: curb   # local development only
+      POSTGRES_DB: curb
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      # -h: the image's first start runs a temporary server that only listens on its socket
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "curb"]
+      interval: 2s
+      retries: 60
+
+  load:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    command: ["python", "backend/load.py"]
+    environment: &database
+      DATABASE_URL: postgresql://curb:curb@db:5432/curb
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment: *database
+    ports: ["8000:8000"]
+    depends_on:
+      load: { condition: service_completed_successfully }
+
+volumes:
+  db:
