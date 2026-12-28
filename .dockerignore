@@ -1,0 +1,5 @@
+.git
+continuous_parking_zones.geojson
+**/__pycache__
+.venv
+venv

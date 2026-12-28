@@ -122,7 +122,7 @@
       font-size: 15px;
       padding: 4px 10px;
       border-radius: 6px;
-      min-width: 82px;
+      min-width: 120px;
       text-align: center;
     }
 
@@ -199,6 +199,26 @@
     .preset-btn:focus-visible {
       outline: 3px solid var(--focus-ring);
       outline-offset: 2px;
+    }
+
+    .day-picker {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+    }
+
+    .day-picker .preset-btn {
+      padding: 0;
+      font-size: 13px;
+    }
+
+    .sign-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .sign-list .active-sign {
+      font-weight: 700;
     }
 
     /* High-Contrast Legend */
@@ -404,11 +424,13 @@
   </div>
 
   <!-- Accessible Temporal Filter Widget -->
-  <section class="temporal-panel" aria-label="Time of Day Parking Filter">
+  <section class="temporal-panel" aria-label="Day and Time Parking Filter">
     <div class="temporal-header">
       <label for="time-slider">Check Parking At:</label>
       <span id="time-display" class="time-readout" aria-live="polite">8:00 AM</span>
     </div>
+
+    <div id="day-picker" class="day-picker" role="group" aria-label="Day of the week"></div>
 
     <input
       type="range"
@@ -438,6 +460,8 @@
   <!-- Leaflet JS -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
+  <script src="rules.js"></script>
+
   <script>
     // start map centered on NYC
     const map = L.map('map', {
@@ -453,6 +477,7 @@
     }).addTo(map);
 
     let selectedHour = 8; // Default: 8 AM (range: 8 to 20)
+    let selectedDay = (new Date().getDay() + 6) % 7; // Default: today (Monday = 0)
     let parkingGeoJsonLayer = null;
 
     function formatHour(hour24) {
@@ -461,67 +486,23 @@
       return `${hour24}:00 AM`;
     }
 
-    // convert time token to 24h float
-    function parseTimeToFloat(hourStr, minStr, meridiem) {
-      let h = parseInt(hourStr, 10);
-      const m = minStr ? parseInt(minStr, 10) / 60 : 0;
-      const mer = meridiem.toUpperCase();
+    const STATUS_COLORS = {
+      open: '#047857',
+      metered: '#b45309',
+      restricted: '#b91c1c',
+      unknown: '#334155'
+    };
 
-      if (mer === 'PM' && h !== 12) h += 12;
-      if (mer === 'AM' && h === 12) h = 0;
-      return h + m;
-    }
-
-    // Temporal Logi. Evaluate legality at selectedHour
-    function evaluateCurbStatus(orderDesc, hour24) {
-      const reg = (orderDesc || '').toUpperCase();
-
-      if (!reg || reg === 'UNSPECIFIED') {
-        return { status: 'unknown', label: 'Unclassified Rule', color: '#334155' };
-      }
-
-      // Check for permanent restrictions
-      if (reg.includes('ANYTIME') || reg.includes('BUS STOP') || reg.includes('FIRE ZONE') || reg.includes('HYDRANT')) {
-        return { status: 'restricted', label: 'No Parking / Standing', color: '#b91c1c' };
-      }
-
-      // Extract time windows
-      const timeRangeRegex = /(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*(?:-|TO|THRU|–)\s*(\d{1,2})(?::(\d{2}))?\s*(AM|PM)/gi;
-      const matches = [...reg.matchAll(timeRangeRegex)];
-
-      let isWithinRestrictedWindow = false;
-
-      if (matches.length > 0) {
-        for (const match of matches) {
-          const start = parseTimeToFloat(match[1], match[2], match[3]);
-          const end = parseTimeToFloat(match[4], match[5], match[6]);
-
-          if (start <= end) {
-            if (hour24 >= start && hour24 < end) isWithinRestrictedWindow = true;
-          } else {
-            // Overnight window
-            if (hour24 >= start || hour24 < end) isWithinRestrictedWindow = true;
-          }
-        }
-
-        if (!isWithinRestrictedWindow) {
-          return {
-            status: 'open',
-            label: `Open Parking at ${formatHour(hour24)}`,
-            color: '#047857'
-          };
-        }
-      }
-
-      if (reg.includes('NO PARKING') || reg.includes('NO STANDING') || reg.includes('NO STOPPING') || reg.includes('CLEANING') || reg.includes('BROOM')) {
-        return { status: 'restricted', label: 'No Parking / Standing', color: '#b91c1c' };
-      }
-
-      if (reg.includes('METER') || reg.includes('HR') || reg.includes('LIMIT') || reg.includes('LOADING') || reg.includes('COMMERCIAL')) {
-        return { status: 'metered', label: 'Metered / Time Limit', color: '#b45309' };
-      }
-
-      return { status: 'open', label: 'Open / Permitted', color: '#047857' };
+    // Temporal logic. rules.js reads the signs; this asks it about the chosen day and hour.
+    // Seasonal rules ("MAY 15-SEP 15") are checked against today's date.
+    function evaluateCurbStatus(regulations) {
+      const today = new Date();
+      const result = ParkingRules.evaluate(regulations, {
+        day: selectedDay,
+        minutes: selectedHour * 60,
+        monthDay: (today.getMonth() + 1) * 100 + today.getDate()
+      });
+      return { ...result, color: STATUS_COLORS[result.status] };
     }
 
     // Thinner lines when zoomed out keep neighbouring curbs apart
@@ -532,7 +513,7 @@
 
     function styleCurbLine(feature) {
       const desc = feature.properties ? feature.properties.regulations : '';
-      const evaluation = evaluateCurbStatus(desc, selectedHour);
+      const evaluation = evaluateCurbStatus(desc);
 
       return {
         color: evaluation.color,
@@ -551,8 +532,10 @@
     // accessible popup content for the active hour
     function buildPopupContent(feature) {
       const props = feature.properties || {};
-      const desc = props.regulations || 'No regulation details available.';
-      const evaluation = evaluateCurbStatus(desc, selectedHour);
+      const evaluation = evaluateCurbStatus(props.regulations);
+      const activeSign = evaluation.rule && evaluation.rule.sign;
+      const signs = ParkingRules.splitSigns(props.regulations).map(sign =>
+        `<li${sign === activeSign ? ' class="active-sign"' : ''}>${escapeHtml(sign)}</li>`).join('');
 
       return `
         <div>
@@ -560,9 +543,11 @@
           <small>${escapeHtml(props.from_street)} to ${escapeHtml(props.to_street)}
           (${escapeHtml(props.side_of_street)} side)</small><br/>
           <span class="status-badge" style="background: ${evaluation.color};">
-            ${evaluation.label}
+            ${escapeHtml(evaluation.label)}
           </span>
-          <div><strong>Sign Rule:</strong> ${escapeHtml(desc)}</div>
+          <div><strong>${ParkingRules.DAY_NAMES[selectedDay]}, ${formatHour(selectedHour)}</strong></div>
+          <div>Signs on this curb:</div>
+          <ul class="sign-list">${signs || '<li>None recorded</li>'}</ul>
           <div style="margin-top: 6px; font-size: 13px; color: #334155;">
             <strong>Segment ID:</strong> ${escapeHtml(props.SegmentID || 'N/A')}
           </div>
@@ -701,27 +686,46 @@
 
     const slider = document.getElementById('time-slider');
     const timeDisplay = document.getElementById('time-display');
-    const presetButtons = document.querySelectorAll('.preset-btn');
+    const presetButtons = document.querySelectorAll('.preset-btn[data-hour]');
+    const dayPicker = document.getElementById('day-picker');
 
-    function updateSelectedHour(newHour) {
-      selectedHour = parseInt(newHour, 10);
+    dayPicker.innerHTML = ParkingRules.DAY_NAMES.map((name, day) =>
+      `<button type="button" class="preset-btn" data-day="${day}" aria-label="${name}">${name.slice(0, 3)}</button>`).join('');
+
+    function updateSelectedTime(day, hour) {
+      selectedDay = day;
+      selectedHour = hour;
       slider.value = selectedHour;
-      timeDisplay.textContent = formatHour(selectedHour);
+      timeDisplay.textContent = `${ParkingRules.DAY_NAMES[selectedDay].slice(0, 3)} ${formatHour(selectedHour)}`;
 
       presetButtons.forEach(btn => {
-        btn.classList.toggle('active', parseInt(btn.dataset.hour, 10) === selectedHour);
+        btn.classList.toggle('active', Number(btn.dataset.hour) === selectedHour);
+      });
+      dayPicker.querySelectorAll('button').forEach(btn => {
+        const chosen = Number(btn.dataset.day) === selectedDay;
+        btn.classList.toggle('active', chosen);
+        btn.setAttribute('aria-pressed', chosen);
       });
 
+      map.closePopup();   // its badge would describe the previous time
       if (parkingGeoJsonLayer) {
         parkingGeoJsonLayer.setStyle(styleCurbLine);
       }
+      document.dispatchEvent(new Event('parkingtimechange'));
     }
 
-    slider.addEventListener('input', (e) => updateSelectedHour(e.target.value));
+    slider.addEventListener('input', (e) => updateSelectedTime(selectedDay, Number(e.target.value)));
 
     presetButtons.forEach(btn => {
-      btn.addEventListener('click', () => updateSelectedHour(btn.dataset.hour));
+      btn.addEventListener('click', () => updateSelectedTime(selectedDay, Number(btn.dataset.hour)));
     });
+
+    dayPicker.addEventListener('click', event => {
+      const button = event.target.closest('button');
+      if (button) updateSelectedTime(Number(button.dataset.day), selectedHour);
+    });
+
+    updateSelectedTime(selectedDay, selectedHour);
 
     const legend = L.control({ position: 'topright' });
     legend.onAdd = function () {
@@ -745,6 +749,9 @@
         </div>
         <div class="legend-item">
           <span class="legend-key" style="background: #b91c1c;"></span> No Parking / Standing
+        </div>
+        <div class="legend-item">
+          <span class="legend-key" style="background: #334155;"></span> Not on record
         </div>
       `;
       return div;
