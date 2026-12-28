@@ -59,6 +59,8 @@ test('seasons, including one that wraps the new year', () => {
 test('curb reserved for other vehicles is not open to a car', () => {
   assert.equal(status('TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 8AM-6PM', MON, 9), 'restricted');
   assert.equal(status('3 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 7AM-6PM', MON, 9), 'restricted');
+  assert.equal(status('3 HMP BUSES ONLY 10AM-3PM EXCEPT SUNDAY', MON, 11), 'restricted');
+  assert.equal(status('TAXI HAILING (SYMBOL) TAXI / FHV STAND', MON, 11), 'restricted');
   assert.equal(status('STAR (SYMBOL) AVO DEPT OF SANITATION', SUN, 3), 'restricted');
 });
 

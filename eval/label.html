@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Label parking signs</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 24px 16px 60px; max-width: 760px; font: 16px/1.5 system-ui, sans-serif; color: #0f172a; background: #f8fafc; }
+    h1 { font-size: 20px; margin: 0; }
+    #sign { font-size: 24px; font-weight: 700; line-height: 1.35; margin: 16px 0; padding: 20px; background: #fff; border: 2px solid #0f172a; border-radius: 10px; }
+    fieldset { margin: 0 0 14px; padding: 12px 14px; background: #fff; border: 1px solid #94a3b8; border-radius: 10px; }
+    legend { font-weight: 700; padding: 0 6px; }
+    button, input { font: inherit; min-height: 40px; padding: 4px 12px; border: 1.5px solid #334155; border-radius: 8px; background: #fff; color: inherit; }
+    button { cursor: pointer; }
+    button[aria-pressed="true"], button.primary { background: #0f172a; color: #fff; }
+    :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+    .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+    input { width: 84px; }
+    #error { color: #b91c1c; font-weight: 700; min-height: 24px; }
+    details { margin: 8px 0 16px; }
+  </style>
+</head>
+<body>
+  <h1>Label parking signs: <span id="progress"></span></h1>
+  <details>
+    <summary>How to label</summary>
+    <p>Read the sign and record what it means for an <strong>ordinary car</strong>. Do not look the sign up on the map
+      first; the point is to check the map against you.</p>
+    <ul>
+      <li><strong>Can't park</strong>: no parking, standing or stopping.</li>
+      <li><strong>Reserved for others</strong>: trucks, commercial or authorized vehicles, taxis, buses, ambulances.</li>
+      <li><strong>Metered / time limit</strong>: "2 HMP" is a 2-hour meter.</li>
+      <li><strong>Only says how to park</strong>: for example "angle parking only".</li>
+      <li><strong>Not a parking rule</strong>: directions, information, or a rider that only changes another sign.</li>
+      <li><strong>Hours left blank</strong>: a real rule whose hours are missing ("XYY-XYY").</li>
+    </ul>
+    <p>Times use a 24-hour clock: 7 or 07:00, 13:30, and 24 for midnight at the end of the day. Count school days as
+      Monday to Friday. For a second set of days or hours use "Add hours"; for a second kind of rule use "Add rule".</p>
+  </details>
+
+  <div id="sign"></div>
+  <div id="rules"></div>
+  <button type="button" id="add-rule">Add rule</button>
+  <div id="error" role="alert"></div>
+  <div class="row">
+    <button type="button" id="back">Back</button>
+    <button type="button" id="next" class="primary">Save and next</button>
+    <button type="button" id="download">Download labels</button>
+  </div>
+  <p>Labels are kept in this browser as you go. When you finish, download them, save the file as
+    <code>eval/labels.human.json</code>, and run <code>node eval/score.js eval/labels.human.json --write</code>.</p>
+
+  <script>
+    const KINDS = {
+      no: "Can't park", reserved: 'Reserved for others', limit: 'Metered / time limit',
+      ok: 'Only says how to park', none: 'Not a parking rule', unknown: 'Hours left blank'
+    };
+    const TIMED = ['no', 'reserved', 'limit'];
+    const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    const DAY_SETS = { 'Every day': [0, 1, 2, 3, 4, 5, 6], 'Mon-Fri': [0, 1, 2, 3, 4], 'Mon-Sat': [0, 1, 2, 3, 4, 5] };
+    const STORE = 'curb-sign-labels';
+    const saved = JSON.parse(localStorage.getItem(STORE) || '{}');
+    const byId = id => document.getElementById(id);
+
+    let signs = [];
+    let at = 0;
+    let rules = [];   // the sign being edited; times stay as typed until saved
+
+    const newWindow = () => ({ days: [], start: '', end: '' });
+    const newRule = () => ({ kind: null, windows: [newWindow()], season: { start: '', end: '' } });
+
+    function button(label, pressed, onClick) {
+      const element = document.createElement('button');
+      element.type = 'button';
+      element.textContent = label;
+      if (pressed !== null) element.setAttribute('aria-pressed', pressed);
+      element.addEventListener('click', () => { onClick(); render(); });
+      return element;
+    }
+
+    function field(label, target, key, placeholder) {
+      const input = document.createElement('input');
+      input.value = target[key];
+      input.placeholder = placeholder;
+      input.setAttribute('aria-label', label);
+      input.addEventListener('input', () => { target[key] = input.value; });
+      return input;
+    }
+
+    function row(...children) {
+      const div = document.createElement('div');
+      div.className = 'row';
+      div.append(...children);
+      return div;
+    }
+
+    function render() {
+      byId('progress').textContent = `${at + 1} of ${signs.length} (${Object.keys(saved).length} done)`;
+      byId('sign').textContent = signs[at];
+      byId('rules').replaceChildren(...rules.map((rule, r) => {
+        const box = document.createElement('fieldset');
+        const title = document.createElement('legend');
+        title.textContent = rules.length > 1 ? `Rule ${r + 1}` : 'What does it mean for a car?';
+        box.append(title, row(...Object.entries(KINDS).map(([kind, name]) =>
+          button(name, rule.kind === kind, () => { rule.kind = kind; }))));
+
+        if (TIMED.includes(rule.kind)) {
+          rule.windows.forEach((w, i) => {
+            box.append(
+              row(...DAYS.map((name, day) => button(name, w.days.includes(day), () => {
+                w.days = w.days.includes(day) ? w.days.filter(d => d !== day) : [...w.days, day].sort();
+              }))),
+              row(...Object.entries(DAY_SETS).map(([name, days]) => button(name, null, () => { w.days = [...days]; })),
+                'from', field('Start time', w, 'start', '0'), 'to', field('End time', w, 'end', '24'),
+                ...(rule.windows.length > 1 ? [button('Remove hours', null, () => rule.windows.splice(i, 1))] : [])));
+          });
+          box.append(row(button('Add hours', null, () => rule.windows.push(newWindow())),
+            'Season (MM-DD), if any:', field('Season start', rule.season, 'start', '06-01'), 'to',
+            field('Season end', rule.season, 'end', '11-30')));
+        }
+        if (rules.length > 1) box.append(row(button('Remove rule', null, () => rules.splice(r, 1))));
+        return box;
+      }));
+    }
+
+    function readClock(text, emptyValue) {
+      const match = (text.trim() || emptyValue).match(/^(\d{1,2})(?::?([0-5]\d))?$/);
+      if (!match || Number(match[1]) > 24 || (Number(match[1]) === 24 && Number(match[2] || 0))) {
+        throw new Error(`"${text}" is not a 24-hour time.`);
+      }
+      return `${match[1].padStart(2, '0')}:${match[2] || '00'}`;
+    }
+
+    function finished(rule) {
+      if (!rule.kind) throw new Error('Choose what the sign means.');
+      if (rule.kind === 'none') return { kind: 'none', windows: [], season: null };
+      if (!TIMED.includes(rule.kind)) {
+        return { kind: rule.kind, windows: [{ days: DAY_SETS['Every day'], start: '00:00', end: '24:00' }], season: null };
+      }
+      const { start, end } = rule.season;
+      if ((start || end) && !(/^\d\d-\d\d$/.test(start) && /^\d\d-\d\d$/.test(end))) {
+        throw new Error('Write both season dates as MM-DD.');
+      }
+      return {
+        kind: rule.kind,
+        windows: rule.windows.map(w => {
+          if (!w.days.length) throw new Error('Choose the days.');
+          return { days: w.days, start: readClock(w.start, '0'), end: readClock(w.end, '24') };
+        }),
+        season: start ? { start, end } : null
+      };
+    }
+
+    function open(index) {
+      at = Math.max(0, Math.min(signs.length - 1, index));
+      const label = saved[signs[at]];
+      rules = label
+        ? label.map(rule => ({
+          kind: rule.kind,
+          windows: rule.windows.length ? rule.windows.map(w => ({ ...w, days: [...w.days] })) : [newWindow()],
+          season: rule.season ? { ...rule.season } : { start: '', end: '' }
+        }))
+        : [newRule()];
+      byId('error').textContent = '';
+      render();
+    }
+
+    byId('add-rule').addEventListener('click', () => { rules.push(newRule()); render(); });
+    byId('back').addEventListener('click', () => open(at - 1));
+    byId('next').addEventListener('click', () => {
+      try {
+        saved[signs[at]] = rules.map(finished);
+      } catch (error) {
+        byId('error').textContent = error.message;
+        return;
+      }
+      localStorage.setItem(STORE, JSON.stringify(saved));
+      if (at === signs.length - 1) {
+        render();
+        byId('error').textContent = 'That was the last sign. Download your labels.';
+      } else {
+        open(at + 1);
+        byId('sign').scrollIntoView({ block: 'nearest' });
+      }
+    });
+    byId('download').addEventListener('click', () => {
+      const labeler = prompt('Your name, for the report:');
+      if (!labeler) return;
+      const file = new Blob([JSON.stringify({ labeler, labels: saved }, null, 1)], { type: 'application/json' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(file);
+      link.download = 'labels.human.json';
+      link.click();
+    });
+
+    fetch('sample.json')
+      .then(response => response.json())
+      .then(sample => {
+        signs = sample.toLabel;
+        const firstOpen = signs.findIndex(sign => !saved[sign]);
+        open(firstOpen === -1 ? 0 : firstOpen);
+      })
+      .catch(() => { byId('sign').textContent = 'Serve the project folder first: python -m http.server 8000'; });
+  </script>
+</body>
+</html>

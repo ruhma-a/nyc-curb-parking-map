@@ -42,7 +42,7 @@
     ['Market vehicles only', '(?:FARMERS|FLEA) MARKET(?: LOADING)? ONLY'],
     ['Loading zone', 'LOADING ONLY|NEIGHBORHOOD LOADING ZONE|HOTEL LOADING ZONE'],
     ['Bus layover only', 'BUS LAYOVER ONLY'],
-    ['Taxi / for-hire vehicles only', 'TAXI(?:/FHV)? RELIEF STAND|TAXI STAND|TAXI/FHV|FOR[- ]HIRE VEHICLES ONLY'],
+    ['Taxi / for-hire vehicles only', 'TAXI(?:/FHV)? RELIEF STAND|TAXI(?: ?/ ?FHV)? STAND|TAXI/FHV|FOR[- ]HIRE VEHICLES ONLY'],
     ['Ambulance / ambulette only', '(?:AMBULANCE|AMBULETTE|ACCESS-A-RIDE) ONLY'],
     ['Doctor plates only', 'DOCTOR LICENSE PLATES ONLY'],
     ['Press plates only', 'NYP LICENSE PLATES ONLY'],
@@ -56,7 +56,7 @@
     '(?<no>\\bN[OP] (?:STOPPING|STANDING|PARKING)\\b(?: EXCEPT COMM(?:ERCIAL)? VEHICLES METERED PARKING)?)',
     '(?<permitted>\\bPARKING PERMITTED\\b)',
     '(?<layout>\\b(?:(?:BACK IN )?(?:ANGLE|\\d+ DEG(?:REE)?)|PARALLEL) PARKING ONLY\\b)',
-    '(?<limit>\\b\\d+(?:/\\d+)?\\s*(?:HMP|MMP|HP|(?:HOUR|HR|MINUTE)(?: METERED| MUNI-METER)? PARKING)\\b(?<whom>\\s+(?:COMMERCIAL VEHICLES|BUSES WITH PERMIT) ONLY)?)',
+    '(?<limit>\\b\\d+(?:/\\d+)?\\s*(?:HMP|MMP|HP|(?:HOUR|HR|MINUTE)(?: METERED| MUNI-METER)? PARKING)\\b(?<whom>\\s+(?:COMMERCIAL VEHICLES|BUSES(?: WITH PERMIT)?) ONLY)?)',
     `(?<reserved>\\b(?:${RESERVED.map(([, pattern]) => pattern).join('|')})\\b)`,
     `(?<season>${SEASON})`,
     `(?<time>${TIME_RANGE})`,
@@ -167,7 +167,7 @@
         open('open', token.text.charAt(0) + token.text.slice(1).toLowerCase());
       } else if (token.type === 'limit') {
         if (!token.whom) open('metered', limitLabel(token.text));
-        else open('restricted', /BUSES/.test(token.whom) ? 'Permit buses only' : 'Commercial vehicles only');
+        else open('restricted', /BUSES/.test(token.whom) ? 'Buses only' : 'Commercial vehicles only');
       } else if (token.type === 'reserved') {
         // "NO STANDING HOTEL LOADING ZONE" is one rule, but "... OTHER TIMES HOTEL LOADING ZONE" is a second one
         if (current && !current.when.length && !otherTimes) continue;
