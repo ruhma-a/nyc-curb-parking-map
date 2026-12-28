@@ -1,0 +1,16 @@
+Labels: Claude (AI), read from the sign text without running the parser. Provisional until labels.human.json exists.
+
+Signs as found on the street: 200/200 = 100.0% (95% CI 98.1% to 100.0%)
+  original map, daytime can-I-park only: 73/200 = 36.5%
+Held-out wordings, rare ones included: 98/100 = 98.0% (95% CI 93.0% to 99.4%)
+  original map, daytime can-I-park only: 29/100 = 29.0%
+
+Wrong: 2
+- TAXI HAILING (SYMBOL) TAXI / FHV STAND
+    label:  restricted all year [[0,10080]]
+    parser: restricted all year [[0,10080]]
+    (missed on the first run and fixed since; still counted as wrong)
+- 3 HMP BUSES ONLY 10AM-3PM EXCEPT SUNDAY
+    label:  restricted all year [[600,900],[2040,2340],[3480,3780],[4920,5220],[6360,6660],[7800,8100]]
+    parser: restricted all year [[600,900],[2040,2340],[3480,3780],[4920,5220],[6360,6660],[7800,8100]]
+    (missed on the first run and fixed since; still counted as wrong)
