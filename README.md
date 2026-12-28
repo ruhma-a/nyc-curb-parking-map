@@ -20,7 +20,11 @@ This project bridges that gap through an end-to-end geospatial ETL pipeline and 
 
 * **Geospatial Curb-Line Snapping (`generate_curbs.py`):** Uses `GeoPandas` and `Shapely` to filter the NYC DCP LION geodatabase to physical roadbed layers (`RB_Layer` in `['R', 'B']`), performs nearest-neighbor spatial joins (`sjoin_nearest`), aggregates regulations by `SegmentID`, and exports continuous `LineString` geometries to web-ready WGS84 (`EPSG:4326`) GeoJSON.
 
-* **Dynamic Temporal Filtering (8 AM – 8 PM):** Features an interactive time slider and quick-select presets powered by client-side JavaScript regular expressions (`Regex`) that parse sign time windows (e.g., `8AM–6PM`, `8:30AM–9:30AM`) and dynamically update curb colors and pop-up status badges as restrictions expire.
+* **Day and Time Filtering (`rules.js`):** Pick a day and an hour, and the curbs recolor. The sign parser reads days, ranges, exceptions, overnight hours and seasons (`MONDAY-FRIDAY 6PM-MIDNIGHT SATURDAY 8AM-MIDNIGHT`, `EXCEPT SUNDAY`, `MAY 15-SEP 15`), and the strictest sign on a curb wins. Signs with missing hours show as "not on record", never as open.
+
+* **Measured Accuracy (`eval/`):** The parser is scored against labeled signs it was not written against. See [Accuracy](#accuracy).
+
+* **Spatial API (`backend/`):** PostGIS and FastAPI answer "what can I park near here at 3 PM, and until when?" over all 308,769 curb zones in about 3 ms. See [Backend API](#backend-api).
 
 * **Borough Filtering & Address Search:** Enables instant lookup of NYC addresses alongside borough-level filtering for focused exploration.
 
@@ -40,7 +44,7 @@ NYC DCP LION (lion.gdb)  ──► [ generate_curbs.py ] ◄──────�
                                     │
                                     ▼
                         [ index.html (Leaflet.js) ]
-                  (Color-Coding, Search & 8AM–8PM Filter)
+                  (Color-Coding, Search, Day & Hour Filter)
 
 ```
 
@@ -57,7 +61,61 @@ NYC DCP LION (lion.gdb)  ──► [ generate_curbs.py ] ◄──────�
 
 * **Frontend & Mapping:** HTML5, CSS3, Vanilla JavaScript (ES6+), `Leaflet.js`, Fetch API
 
-* **Deployment:** GitHub Pages
+* **Backend:** PostgreSQL 16, PostGIS, FastAPI, psycopg 3, Docker Compose
+
+* **Deployment:** GitHub Pages (map)
+
+## Accuracy
+
+`eval/sample.js` drew a seeded random sample after the parser was committed: 200 signs as they occur on the street, plus 100 wordings from the half of the vocabulary held out during development, where the rare signs are. A sign counts as correct only if everything matches: whether a car may park, every day, every start and end time, and the season.
+
+| | Street signs (200) | Held-out wordings (100) |
+| ----- | ----- | ----- |
+| **`rules.js`, first run** | **100%** (95% CI 98.1–100%) | **98%** (95% CI 93.0–99.4%) |
+| Original map logic, no days (easier test: can I park, 8 AM–8 PM) | 36.5% | 29% |
+
+> **These figures are provisional.** The labels behind them (`eval/labels.ai.json`) were written by an AI assistant that also worked on the parser, so they may share its blind spots. Hand labels will replace them.
+
+The two misses have since been fixed, but the score still counts them as wrong. The score covers reading the sign text. It does not cover whether the city's record matches the street, or whether a sign was placed on the right stretch of curb.
+
+To label the sample by hand, serve the project, open `http://localhost:8000/eval/label.html`, and score the downloaded file:
+
+```
+node eval/score.js eval/labels.human.json --write
+```
+
+## Backend API
+
+```
+docker compose up --build
+```
+
+This starts PostGIS, loads every zone, and serves the API with interactive docs at `http://localhost:8000/docs`.
+
+```
+curl "http://localhost:8000/parking/nearby?lat=40.778&lng=-73.954&at=2026-07-14T15:00&stay_minutes=120"
+```
+
+The response is GeoJSON, nearest curb first, with each curb's signs and `parkable_until`, the time the next restriction starts.
+
+**How it works.** `rules.js` is the only sign parser. `backend/export_rules.js` writes its reading of each of the 2,339 sign wordings as minutes of the week, which PostgreSQL stores as an `int4multirange`. "Is this rule on at any point during my stay?" is then a single overlap test. A test checks that the database and the map agree on every combination of signs in the city.
+
+**Benchmark** (`python backend/benchmark.py --queries 200`): random curbs, 250 m radius, 308,769 zones, PostgreSQL 16 on 4 CPUs with data in memory. Both runs must return identical rows.
+
+| Query | Without GiST index (median / p95) | With GiST index (median / p95) | Speedup (median) |
+| ----- | ----- | ----- | ----- |
+| Spatial lookup only | 130 ms / 161 ms | 0.36 ms / 0.48 ms | 361x |
+| **Full API query** | 389 ms / 532 ms | 2.6 ms / 3.9 ms | **151x** |
+
+**Tests.**
+
+```
+node --test tests/*.test.js
+pip install -r backend/requirements.txt pytest httpx
+pytest tests/          # needs the loaded database
+```
+
+After changing `rules.js` or the zone files, run `node backend/export_rules.js` and then `python backend/load.py`.
 
 ## Local Setup & Usage
 
@@ -105,7 +163,7 @@ To scale this prototype from a borough-level web map into a city-wide production
 
 * **Vector Tiles for City-Wide Scale:** Converting static GeoJSON outputs into vector tiles (such as `PMTiles` or Mapbox Vector Tiles) to eliminate mobile browser memory overhead when rendering all 1,000,000+ city-wide signs simultaneously.
 
-* **Day-of-Week & NLP Rule Parsing:** Expanding the temporal engine beyond daily `8 AM – 8 PM` windows to parse calendar exceptions (e.g., *"Except Sunday"*, Alternate Side Parking street-cleaning days) using lightweight NLP extraction.
+* **Holidays and School Calendar:** Holiday-only rules and suspensions are not applied yet, and "school days" are treated as every Monday to Friday.
 
 * **True Sidewalk Curb Offsets:** Combining LION `StreetWidth` fields with OpenData `facing_direction` attributes and `Node_stname` tables to offset roadbed centerlines onto exact left and right sidewalk edges with cross-street context.
 
