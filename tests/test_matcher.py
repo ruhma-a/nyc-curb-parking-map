@@ -29,7 +29,7 @@ def sign(position, regulation=SWEEP, arrow=None, **changes):
 
 
 def zones(*signs, line=NORTHBOUND, side="E", width=40):
-    built, reason = m.build_zones(pd.DataFrame(signs), line, width, side)
+    built, reason = m.build_zones(list(signs), line, width, side)
     assert reason == ""
     return built
 
@@ -105,7 +105,7 @@ def test_the_curb_is_half_the_width_towards_the_sign_side(line, side, dx, dy):
 
 
 def test_a_side_that_does_not_fit_the_street_is_rejected():
-    built, reason = m.build_zones(pd.DataFrame([sign(100)]), NORTHBOUND, 40, "N")
+    built, reason = m.build_zones([sign(100)], NORTHBOUND, 40, "N")
     assert built is None and reason == "side_does_not_fit_segment_direction"
 
 

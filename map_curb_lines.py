@@ -1,5 +1,7 @@
 import argparse
 import re
+from itertools import groupby
+from operator import itemgetter
 
 import geopandas as gpd
 import numpy as np
@@ -17,6 +19,13 @@ COMPASS_VECTORS = {"North": (0, 1), "South": (0, -1), "East": (1, 0), "West": (-
 MAX_MATCH_DISTANCE_FT = 100
 DEFAULT_STREET_WIDTH_FT = 30
 MIN_ZONE_LENGTH_FT = 1
+
+# What build_zones needs to know about each sign
+SIGN_COLUMNS = [
+    "lion_idx", "side_of_street", "StreetWidth_Min", "SegmentID", "sign_x_coord", "sign_y_coord",
+    "arrow", "arrow_direction", "regulation", "order_number", "sign_description",
+    "borough", "on_street", "from_street", "to_street",
+]
 
 # Strictest first; the first pattern found in a description sets the zone's rule class
 RULE_CLASSES = [
@@ -125,22 +134,26 @@ def match_signs_to_lion(signs, lion):
 
     lion_by_key = {}
     for boro in BOROUGH_CODES.values():
-        in_boro = lion[(lion["LBoro"] == boro) | (lion["RBoro"] == boro)]
-        for key, group in in_boro.groupby("street_key"):
-            lion_by_key[(boro, key)] = group
+        in_boro = lion.index[(lion["LBoro"] == boro) | (lion["RBoro"] == boro)].to_numpy()
+        for key, rows in pd.Series(in_boro).groupby(lion["street_key"].to_numpy()[in_boro]).indices.items():
+            lion_by_key[(boro, key)] = in_boro[rows]
+    lines = lion.geometry.values
 
-    for key, group in locations.groupby(["boro_code", "street_key"]):
+    matched_idx = locations["lion_idx"].to_numpy().copy()
+    matched_dist = locations["match_dist"].to_numpy().copy()
+    x, y = locations["sign_x_coord"].to_numpy(), locations["sign_y_coord"].to_numpy()
+    for key, rows in locations.groupby(["boro_code", "street_key"]).indices.items():
         boro, street = key
         names = [street, *alternative_names(street)]
         candidates = next((lion_by_key[boro, n] for n in names if (boro, n) in lion_by_key), None)
         if candidates is None:
             continue
-        points = shapely.points(group["sign_x_coord"].values, group["sign_y_coord"].values)
-        tree = STRtree(candidates.geometry.values)
-        point_idx, line_idx = tree.query_nearest(points, return_distance=False, all_matches=False)
-        dist = shapely.distance(points[point_idx], candidates.geometry.values[line_idx])
-        locations.loc[group.index[point_idx], "lion_idx"] = candidates.index.values[line_idx]
-        locations.loc[group.index[point_idx], "match_dist"] = dist
+        points = shapely.points(x[rows], y[rows])
+        street_lines = lines[candidates]
+        point_idx, line_idx = STRtree(street_lines).query_nearest(points, all_matches=False)
+        matched_idx[rows[point_idx]] = candidates[line_idx]
+        matched_dist[rows[point_idx]] = shapely.distance(points[point_idx], street_lines[line_idx])
+    locations["lion_idx"], locations["match_dist"] = matched_idx, matched_dist
 
     matched = signs.merge(
         locations, on=["boro_code", "street_key", "sign_x_coord", "sign_y_coord"], how="left"
@@ -214,7 +227,10 @@ def sign_spans(signs, seg_len):
 
 
 def build_zones(group, centerline, width_ft, side):
-    """Cut the curb for one segment side into pieces, each carrying the signs that govern it."""
+    """Cut the curb for one segment side into pieces, each carrying the signs that govern it.
+
+    `group` is a list of sign records (dicts).
+    """
     offset_left = side_is_left(centerline, side)
     if offset_left is None:
         return None, "side_does_not_fit_segment_direction"
@@ -227,21 +243,17 @@ def build_zones(group, centerline, width_ft, side):
         return None, "curb_offset_failed"
 
     seg_len = centerline.length
-    group = group.copy()
-    group["position"] = shapely.line_locate_point(
-        centerline, shapely.points(group["sign_x_coord"].values, group["sign_y_coord"].values)
-    )
-    records = group.to_dict("records")
+    points = shapely.points([(sign["sign_x_coord"], sign["sign_y_coord"]) for sign in group])
+    positions = shapely.line_locate_point(centerline, points).round(1).tolist()
     described = []
-    for sign in records:
-        pos = round(sign["position"], 1)
+    for sign, pos in zip(group, positions):
         direction = "both"
         if sign["arrow"] == "one_way" and sign["arrow_direction"] in COMPASS_VECTORS:
             tx, ty = tangent_at(centerline, pos)
             cx, cy = COMPASS_VECTORS[sign["arrow_direction"]]
             direction = "forward" if tx * cx + ty * cy > 0 else "backward"
         described.append((pos, direction, sign["regulation"]))
-    spans = [(start, end, sign) for (start, end), sign in zip(sign_spans(described, seg_len), records)]
+    spans = [(start, end, sign) for (start, end), sign in zip(sign_spans(described, seg_len), group)]
 
     cuts = sorted({b for s, e, _ in spans for b in (s, e)})
     pieces = []   # [start, end, signs, texts]; neighbours with the same rules become one
@@ -306,14 +318,19 @@ def main():
     print("Cutting curb lines into regulated zones...")
     zones = []
     reasons = []
-    for (lion_idx, side), group in good.groupby(["lion_idx", "side_of_street"]):
-        width = group["StreetWidth_Min"].iloc[0]
+    # Plain records instead of a DataFrame per curb: pandas spends longer building 100,000 tiny tables than
+    # the geometry takes
+    curb_key = itemgetter("lion_idx", "side_of_street")
+    records = good.sort_values(["lion_idx", "side_of_street"], kind="stable")[SIGN_COLUMNS].to_dict("records")
+    lines = lion.geometry.values
+    for (lion_idx, side), group in groupby(records, key=curb_key):
+        group = list(group)
+        width = group[0]["StreetWidth_Min"]
         if pd.isna(width) or width < 10:
             width = DEFAULT_STREET_WIDTH_FT
-        result, reason = build_zones(group, lion.geometry[lion_idx], width, side)
+        result, reason = build_zones(group, lines[lion_idx], width, side)
         if result is None:
-            group = group.assign(reject_reason=reason)
-            reasons.append(group)
+            reasons.append(pd.DataFrame(group).assign(reject_reason=reason))
         else:
             zones.extend(result)
 

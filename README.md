@@ -16,15 +16,15 @@ This project bridges that gap through an end-to-end geospatial ETL pipeline and 
 
 ## **✨**Key Features
 
-* **Automated Python ETL Pipeline (`data_cleaning.py`):** Filters raw NYC OpenData records to isolate active sign inventory (`record_type == 'Current'`), excludes historical repair orders, and validates NY State Plane coordinates (`sign_x_coord`, `sign_y_coord` in `EPSG:2263`).
+* **Record Checks:** Every sign record is checked for a coordinate inside the city, a known borough, a street name and a side of the street. Records that fail go to `rejected_signs.csv` with the reason. None disappears silently.
 
-* **Geospatial Curb-Line Snapping (`generate_curbs.py`):** Uses `GeoPandas` and `Shapely` to filter the NYC DCP LION geodatabase to physical roadbed layers (`RB_Layer` in `['R', 'B']`), performs nearest-neighbor spatial joins (`sjoin_nearest`), aggregates regulations by `SegmentID`, and exports continuous `LineString` geometries to web-ready WGS84 (`EPSG:4326`) GeoJSON.
+* **Curb Matching (`map_curb_lines.py`):** Places each sign on the nearest LION segment with the same street name and borough, moves the line from the middle of the street to the sign's side, and cuts the curb where the rules change. All 441,573 records take about a minute. See [SUMMARY.md](SUMMARY.md).
 
 * **Day and Time Filtering (`rules.js`):** Pick a day and an hour, and the curbs recolor. The sign parser reads days, ranges, exceptions, overnight hours and seasons (`MONDAY-FRIDAY 6PM-MIDNIGHT SATURDAY 8AM-MIDNIGHT`, `EXCEPT SUNDAY`, `MAY 15-SEP 15`), and the strictest sign on a curb wins. Signs with missing hours show as "not on record", never as open.
 
 * **Measured Accuracy (`eval/`):** The parser is scored against labeled signs it was not written against. See [Accuracy](#accuracy).
 
-* **Spatial API (`backend/`):** PostGIS and FastAPI answer "what can I park near here at 3 PM, and until when?" over all 308,769 curb zones in about 3 ms. See [Backend API](#backend-api).
+* **Spatial API (`backend/`):** PostGIS and FastAPI answer "what can I park near here at 3 PM, and until when?" over all 156,314 curb zones in about 4 ms. See [Backend API](#backend-api).
 
 * **Borough Filtering & Address Search:** Enables instant lookup of NYC addresses alongside borough-level filtering for focused exploration.
 
@@ -35,16 +35,13 @@ This project bridges that gap through an end-to-end geospatial ETL pipeline and 
 ## System Architecture & Data Pipeline
 
 ```
-NYC OpenData (nfid-uabd) ──► [ data_cleaning.py ] ──► Cleaned_Parking_Data.csv
-                                                            │
-NYC DCP LION (lion.gdb)  ──► [ generate_curbs.py ] ◄────────┘
-                                    │
-                                    ▼
-                     continuous_parking_zones.geojson
-                                    │
-                                    ▼
-                        [ index.html (Leaflet.js) ]
-                  (Color-Coding, Search, Day & Hour Filter)
+NYC OpenData (nfid-uabd) ──┐
+                           ├─► map_curb_lines.py ─► split_boroughs.py ─► zones/*.geojson
+NYC DCP LION (lion.gdb)  ──┘                                               │
+                                        ┌──────────────────────────────────┤
+                                        ▼                                  ▼
+                            index.html (Leaflet map)          backend/ (PostGIS + FastAPI)
+                                        └──── "Find parking here" ────────►┘
 
 ```
 
@@ -84,13 +81,19 @@ To label the sample by hand, serve the project, open `http://localhost:8000/eval
 node eval/score.js eval/labels.human.json --write
 ```
 
+**Curb placement** has not been measured yet. `eval/sample_blocks.py` drew 300 random curbs to check against Street View. Serve the project, open `http://localhost:8000/eval/blocks.html`, and score the downloaded file, all 300 or as many as are done:
+
+```
+python eval/score_blocks.py eval/blocks.human.json --write
+```
+
 ## Backend API
 
 ```
 docker compose up --build
 ```
 
-This starts PostGIS, loads every zone, and serves the API with interactive docs at `http://localhost:8000/docs`.
+This starts PostGIS, loads every zone, and serves the map at `http://localhost:8000`, where "Find parking here" asks the API, and interactive docs at `http://localhost:8000/docs`.
 
 ```
 curl "http://localhost:8000/parking/nearby?lat=40.778&lng=-73.954&at=2026-07-14T15:00&stay_minutes=120"
@@ -98,21 +101,22 @@ curl "http://localhost:8000/parking/nearby?lat=40.778&lng=-73.954&at=2026-07-14T
 
 The response is GeoJSON, nearest curb first, with each curb's signs and `parkable_until`, the time the next restriction starts.
 
-**How it works.** `rules.js` is the only sign parser. `backend/export_rules.js` writes its reading of each of the 2,339 sign wordings as minutes of the week, which PostgreSQL stores as an `int4multirange`. "Is this rule on at any point during my stay?" is then a single overlap test. A test checks that the database and the map agree on every combination of signs in the city.
+**How it works.** `rules.js` is the only sign parser. `backend/export_rules.js` writes its reading of each of the 2,346 sign wordings as minutes of the week, which PostgreSQL stores as an `int4multirange`. "Is this rule on at any point during my stay?" is then a single overlap test. A test checks that the database and the map agree on every combination of signs in the city.
 
-**Benchmark** (`python backend/benchmark.py --queries 200`): random curbs, 250 m radius, 308,769 zones, PostgreSQL 16 on 4 CPUs with data in memory. Both runs must return identical rows.
+**Benchmark** (`python backend/benchmark.py --queries 200`): random curbs, 250 m radius, 156,314 zones, PostgreSQL 16 on 4 CPUs with data in memory. Both runs must return identical rows.
 
 | Query | Without GiST index (median / p95) | With GiST index (median / p95) | Speedup (median) |
 | ----- | ----- | ----- | ----- |
-| Spatial lookup only | 130 ms / 161 ms | 0.36 ms / 0.48 ms | 361x |
-| **Full API query** | 389 ms / 532 ms | 2.6 ms / 3.9 ms | **151x** |
+| Spatial lookup only | 198 ms / 221 ms | 0.56 ms / 1.01 ms | 351x |
+| **Full API query** | 661 ms / 905 ms | 4.2 ms / 6.8 ms | **159x** |
 
 **Tests.**
 
 ```
 node --test tests/*.test.js
-pip install -r backend/requirements.txt pytest httpx
-pytest tests/          # needs the loaded database
+pip install -r backend/requirements.txt geopandas pytest httpx
+pytest tests/test_matcher.py   # the curb matcher, needs no data
+pytest tests/test_api.py       # needs the loaded database
 ```
 
 After changing `rules.js` or the zone files, run `node backend/export_rules.js` and then `python backend/load.py`.
@@ -147,12 +151,13 @@ Because raw geospatial datasets (`lion.gdb` and OpenData CSVs) exceed GitHub's f
 4. **Run the ETL & Spatial Pipeline**
 
    ```
-   python data_cleaning.py
-   python generate_curbs.py
+   python map_curb_lines.py --signs <signs.csv> --lion <lion.gdb>
+   python split_boroughs.py
+   python build_street_index.py
    
    ```
 
-   This outputs `continuous_parking_zones.geojson` in the project root.
+   This writes `zones/`, which the map and the API read. `data_cleaning.py` and `generate_curbs.py` are the first version of this pipeline and are no longer part of it.
 
 5. **Launch the Web Map**
    Serve the root directory using any static HTTP server (e.g., VS Code Live Server or `python -m http.server 8000`) and open `http://localhost:8000`.
@@ -161,7 +166,7 @@ Because raw geospatial datasets (`lion.gdb` and OpenData CSVs) exceed GitHub's f
 
 To scale this prototype from a borough-level web map into a city-wide production tool for NYC DOT, future iterations will target:
 
-* **Vector Tiles for City-Wide Scale:** Converting static GeoJSON outputs into vector tiles (such as `PMTiles` or Mapbox Vector Tiles) to eliminate mobile browser memory overhead when rendering all 1,000,000+ city-wide signs simultaneously.
+* **Vector Tiles for City-Wide Scale:** Converting static GeoJSON outputs into vector tiles (such as `PMTiles` or Mapbox Vector Tiles) to eliminate mobile browser memory overhead when rendering all 156,314 city-wide curb zones simultaneously.
 
 * **Holidays and School Calendar:** Holiday-only rules and suspensions are not applied yet, and "school days" are treated as every Monday to Friday.
 

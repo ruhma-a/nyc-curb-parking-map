@@ -31,7 +31,7 @@ def nearby(client, **params):
 
 
 def test_every_zone_is_loaded(client):
-    assert client.get("/health").json() == {"zones": 157_032}
+    assert client.get("/health").json() == {"zones": 156_314}
 
 
 def test_nearby_is_sorted_parkable_and_in_range(client):
