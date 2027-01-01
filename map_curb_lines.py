@@ -2,12 +2,7 @@ import argparse
 import re
 
 import geopandas as gpd
-<<<<<<< HEAD
-import pandas as pd
-from shapely.geometry import LineString
-=======
 import numpy as np
->>>>>>> e22f9e21a0cc30c502920dc76f40e0cad4263c08
 import pandas as pd
 import shapely
 from shapely.geometry import LineString
@@ -218,28 +213,6 @@ def build_zones(group, centerline, width_ft, side):
 
 
 def main():
-<<<<<<< HEAD
-     points_file = 'Cleaned_Parking_Data.csv'
-     df_points = pd.read_csv(points_file, low_memory=False)
-
-    if "sign_x_coord" in df_points.columns and "sign_y_coord" in df_points.columns:
-       gdf_points = gpd.GeoDataFrame(
-            df_points,
-            geometry=gpd.points_from_xy(
-                df_points["sign_x_coord"], df_points["sign_y_coord"]
-            ),
-            crs="EPSG:2263",
-        )
-
-    curbs_file = r"C:\Users\arsha\Downloads\nyclion\lion\lion.gdb"
-    gdf_curbs = gpd.read_file(curbs_file, layer="lion").to_crs("EPSG:2263")
-
-    if "RB_Layer" in gdf_curbs.columns:
-        gdf_curbs = gdf_curbs[gdf_curbs["RB_Layer"].isin(["R", "B"])]
-
-    if "SegmentID" in gdf_curbs.columns:
-        gdf_curbs["segment_id"] = gdf_curbs["SegmentID"]
-=======
     parser = argparse.ArgumentParser(description="Map parking regulations onto LION curb lines")
     parser.add_argument("--signs", default="data/Parking_Regulation_Locations_and_Signs_20261030.csv")
     parser.add_argument("--lion", default="data/lion/lion.gdb")
@@ -277,7 +250,6 @@ def main():
 
     if reasons:
         rejected = pd.concat([rejected] + reasons)
->>>>>>> e22f9e21a0cc30c502920dc76f40e0cad4263c08
 
     gdf = gpd.GeoDataFrame(zones, geometry="geometry", crs=NYC_STATE_PLANE).to_crs("EPSG:4326")
     gdf.to_file(args.out, driver="GeoJSON")
@@ -287,21 +259,6 @@ def main():
     print(rejected["reject_reason"].value_counts().to_string())
     print(f"Success! {len(gdf):,} curb zones saved to {args.out}.")
 
-<<<<<<< HEAD
-    print("Generating continuous curb lines...")
 
-    continuous_lines = snapped_points.groupby('segment_id').apply(create_continuous_line)
-
-    gdf_continuous = gpd.GeoDataFrame(
-#         geometry=continuous_lines.dropna(),
-#         crs="EPSG:2263"
-#     )
-
-#     gdf_continuous.to_crs("EPSG:4326").to_file("continuous_parking_zones.geojson", driver="GeoJSON")
-#     print("Success! Continuous curb lines saved to continuous_parking_zones.geojson.")
-
-# if __name__ == "__main__":
-#     main()
-=======
->>>>>>> e22f9e21a0cc30c502920dc76f40e0cad4263c08
-
+if __name__ == "__main__":
+    main()
