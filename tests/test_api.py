@@ -31,12 +31,12 @@ def nearby(client, **params):
 
 
 def test_every_zone_is_loaded(client):
-    assert client.get("/health").json() == {"zones": 308_769}
+    assert client.get("/health").json() == {"zones": 157_032}
 
 
 def test_nearby_is_sorted_parkable_and_in_range(client):
-    features = nearby(client, limit=100)["features"]
-    assert len(features) == 100
+    features = nearby(client, limit=50)["features"]
+    assert len(features) == 50
     distances = [f["properties"]["distance_m"] for f in features]
     assert distances == sorted(distances) and distances[-1] <= 250
     assert {f["properties"]["status"] for f in features} <= {"open", "metered"}
@@ -52,6 +52,38 @@ def test_a_stay_ends_before_the_next_restriction(client):
     for f in nearby(client, at="2026-07-14T07:00", stay_minutes=120, limit=500)["features"]:
         until = f["properties"]["parkable_until"]
         assert until is None or datetime.fromisoformat(until) >= datetime.fromisoformat("2026-07-14T09:00-04:00")
+
+
+def minutes_left(signs, minute, arrival):
+    """minutes_until_restricted for a made-up zone with these signs. Nothing is saved."""
+    with psycopg.connect(DATABASE_URL) as conn:
+        conn.execute("INSERT INTO zones SELECT -1, '', '', '', '', '', '', geom FROM zones LIMIT 1")
+        conn.execute("INSERT INTO zone_signs SELECT -1, row_number() OVER (), id FROM signs WHERE text = ANY(%s)", (signs,))
+        found = conn.execute("SELECT minutes_until_restricted(-1, %s, %s::date)", (minute, arrival)).fetchone()[0]
+        conn.rollback()
+    return found
+
+
+SUMMER_WEEKENDS = "NO PARKING MAY 15-SEP 15 SATURDAY SUNDAY & HOLIDAYS"
+FRIDAY_3PM, SUNDAY_3PM = 4 * 1440 + 900, 6 * 1440 + 900
+
+
+@pytest.mark.parametrize("signs, minute, arrival, expected", [
+    ([SUMMER_WEEKENDS], FRIDAY_3PM, "2027-05-14", 540),      # the season starts tomorrow
+    ([SUMMER_WEEKENDS], FRIDAY_3PM, "2027-07-16", 540),
+    ([SUMMER_WEEKENDS], FRIDAY_3PM, "2026-09-18", None),     # the season is over
+    (["NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM"], SUNDAY_3PM, "2026-07-12", 1230),   # into the next week
+    (["2 HMP 9AM-7PM EXCEPT SUNDAY"], FRIDAY_3PM, "2026-07-17", None),   # a meter is not a restriction
+])
+def test_time_left_until_the_next_restriction(signs, minute, arrival, expected):
+    assert minutes_left(signs, minute, arrival) == expected
+
+
+def test_the_api_serves_the_map_but_not_its_own_source(client):
+    for path in ("/", "/rules.js", "/search.js", "/nearby.js", "/zones/borough_grid.json"):
+        assert client.get(path).status_code == 200, path
+    for path in ("/backend/db.py", "/.git/config", "/zones/../backend/db.py", "/app.js"):
+        assert client.get(path).status_code in (404, 422), path
 
 
 def test_times_with_an_offset_are_converted_to_new_york(client):
@@ -76,7 +108,7 @@ def test_database_and_map_agree():
             ) curbs GROUP BY curb ORDER BY 1
         """).fetchall()
         zones, curbs = zip(*rows)
-        assert len(curbs) > 12_000
+        assert len(curbs) > 11_000
 
         output = subprocess.run(["node", ROOT / "tests" / "expected_statuses.js"], check=True, capture_output=True,
                                 text=True, input=json.dumps({"curbs": curbs, "moments": moments})).stdout

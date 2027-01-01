@@ -4,17 +4,21 @@ Interactive docs are at /docs.
 """
 from contextlib import asynccontextmanager
 from datetime import datetime, timedelta
+from pathlib import Path
 from typing import Annotated, Literal
 from zoneinfo import ZoneInfo
 
 from fastapi import FastAPI, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from psycopg.rows import dict_row
 from psycopg_pool import ConnectionPool
 
 from db import DATABASE_URL
 from queries import NEARBY, nearby_params
 
+ROOT = Path(__file__).parent.parent
 NEW_YORK = ZoneInfo("America/New_York")
 PARKABLE = ["open", "metered"]
 EVERY_STATUS = PARKABLE + ["restricted", "unknown"]
@@ -73,3 +77,18 @@ def parking_nearby(
 def health(request: Request):
     with request.app.state.pool.connection() as conn:
         return {"zones": conn.execute("SELECT count(*) AS n FROM zones").fetchone()["n"]}
+
+
+# The map itself, on the same address as the API so that its "Find parking here" button can call it.
+# Files are named one by one: serving the whole folder would also publish .git and the backend's source.
+@app.get("/", include_in_schema=False)
+def index():
+    return FileResponse(ROOT / "index.html")
+
+
+@app.get("/{script}.js", include_in_schema=False)
+def script(script: Literal["rules", "search", "nearby"]):
+    return FileResponse(ROOT / f"{script}.js")
+
+
+app.mount("/zones", StaticFiles(directory=ROOT / "zones"), name="zones")

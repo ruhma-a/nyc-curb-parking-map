@@ -737,6 +737,7 @@
       L.DomEvent.disableClickPropagation(div);
       div.innerHTML = `
         <button type="button" id="locate" class="preset-btn">My location</button>
+        <button type="button" id="find-parking" class="preset-btn" hidden>Find parking here</button>
         <h4><label for="borough">Go to borough</label></h4>
         <select id="borough">${options}</select>
         <div id="map-status" aria-live="polite"></div>
@@ -766,5 +767,6 @@
     showMyLocation(false);
   </script>
   <script src="search.js"></script>
+  <script src="nearby.js"></script>
 </body>
 </html>
