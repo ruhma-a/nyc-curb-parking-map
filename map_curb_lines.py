@@ -28,20 +28,62 @@ RULE_CLASSES = [
 ]
 NOISE_PATTERN = re.compile(r"PANEL|LOCATOR NUMBER")
 
+# NYC State Plane feet, a little wider than the five boroughs. Anything outside is a bad coordinate.
+CITY_BOUNDS = (910_000, 118_000, 1_070_000, 275_000)
+
+# Sign records and LION sometimes name one street differently. These are tried only when the name as
+# written is not in LION, so they can rescue a rejected sign but never move a matched one.
+ORDINAL_WORDS = {
+    "FIRST": "1", "SECOND": "2", "THIRD": "3", "FOURTH": "4", "FIFTH": "5", "SIXTH": "6",
+    "SEVENTH": "7", "EIGHTH": "8", "NINTH": "9", "TENTH": "10", "ELEVENTH": "11", "TWELFTH": "12",
+}
+STREET_ALIASES = [("6 AVENUE", "AVENUE OF THE AMERICAS")]
+
 
 def normalize_name(name):
     return " ".join(str(name).upper().split())
+
+
+def alternative_names(key):
+    """Other spellings of a street name, most likely first."""
+    words = key.split()
+    numbered = " ".join(ORDINAL_WORDS.get(w, w) for w in words)
+    names = [numbered] if numbered != key else []
+    for a, b in STREET_ALIASES:
+        for name in [key, numbered]:
+            names += [b] if name == a else [a] if name == b else []
+    return list(dict.fromkeys(names))
+
+
+def invalid_reasons(df):
+    """Why each sign record cannot be placed on a curb, or "" if it can be tried."""
+    x, y = df["sign_x_coord"], df["sign_y_coord"]
+    x_min, y_min, x_max, y_max = CITY_BOUNDS
+    return np.select(
+        [
+            x.isna() | y.isna(),
+            ~(x.between(x_min, x_max) & y.between(y_min, y_max)),
+            ~df["borough"].isin(BOROUGH_CODES),
+            df["on_street"].isna(),
+            ~df["side_of_street"].isin(SIDE_VECTORS),
+        ],
+        ["no_coordinates", "outside_city", "unknown_borough", "no_street_name", "no_side_of_street"],
+        default="",
+    )
 
 
 def load_signs(csv_path):
     df = pd.read_csv(csv_path, low_memory=False)
     total = len(df)
 
-    # Only signs with coordinates can be placed on the map
-    df = df.dropna(subset=["sign_x_coord", "sign_y_coord"]).copy()
     if "record_type" in df.columns:
         df = df[df["record_type"] == "Current"].copy()
-    print(f"Signs with coordinates: {len(df):,} of {total:,}")
+    reasons = invalid_reasons(df)
+    print(f"Records read: {total:,} | current: {len(df):,} | valid: {(reasons == '').sum():,}")
+    for reason, count in pd.Series(reasons[reasons != ""]).value_counts().items():
+        print(f"  {reason}: {count:,}")
+    invalid = df[reasons != ""].assign(reject_reason=reasons[reasons != ""])
+    df = df[reasons == ""].copy()
 
     df["street_key"] = df["on_street"].map(normalize_name)
     df["boro_code"] = df["borough"].map(BOROUGH_CODES)
@@ -58,7 +100,7 @@ def load_signs(csv_path):
         np.where(arrow.str.startswith("<") & arrow.str.endswith(">"), "both", "one_way"),
     )
     df = df[~desc.str.contains(NOISE_PATTERN)]
-    return df
+    return df, invalid
 
 
 def load_lion(gdb_path, layer):
@@ -88,7 +130,9 @@ def match_signs_to_lion(signs, lion):
             lion_by_key[(boro, key)] = group
 
     for key, group in locations.groupby(["boro_code", "street_key"]):
-        candidates = lion_by_key.get(key)
+        boro, street = key
+        names = [street, *alternative_names(street)]
+        candidates = next((lion_by_key[boro, n] for n in names if (boro, n) in lion_by_key), None)
         if candidates is None:
             continue
         points = shapely.points(group["sign_x_coord"].values, group["sign_y_coord"].values)
@@ -108,8 +152,8 @@ def match_signs_to_lion(signs, lion):
     return matched
 
 
-def curb_line(centerline, side):
-    # The curb is the centerline offset half the street width toward the sign's side.
+def side_is_left(centerline, side):
+    """Whether the sign's side of the street is to the left of the segment, or None if it does not fit."""
     # Shapely offsets to the left for positive distances, so pick the sign from the left normal.
     x0, y0 = centerline.coords[0]
     x1, y1 = centerline.coords[-1]
@@ -146,9 +190,32 @@ def strictest_class(texts):
     return "other"
 
 
+def sign_spans(signs, seg_len):
+    """The stretch of curb each sign governs, as (start, end) feet along the segment.
+
+    `signs` is a list of (position, direction, regulation). A regulation runs from its sign, in the
+    direction of the arrow, to the next post carrying the same regulation, even if other signs stand
+    between the two. Without such a post it runs to the next post of any kind, or the end of the block.
+    """
+    stops = sorted({pos for pos, _, _ in signs})
+    by_regulation = {}
+    for pos, _, regulation in signs:
+        by_regulation.setdefault(regulation, set()).add(pos)
+
+    spans = []
+    for pos, direction, regulation in signs:
+        same = by_regulation[regulation]
+        later = [p for p in same if p > pos] or [p for p in stops if p > pos]
+        earlier = [p for p in same if p < pos] or [p for p in stops if p < pos]
+        start = pos if direction == "forward" else max(earlier, default=0.0)
+        end = pos if direction == "backward" else min(later, default=seg_len)
+        spans.append((start, end))
+    return spans
+
+
 def build_zones(group, centerline, width_ft, side):
     """Cut the curb for one segment side into pieces, each carrying the signs that govern it."""
-    offset_left = curb_line(centerline, side)
+    offset_left = side_is_left(centerline, side)
     if offset_left is None:
         return None, "side_does_not_fit_segment_direction"
 
@@ -164,33 +231,35 @@ def build_zones(group, centerline, width_ft, side):
     group["position"] = shapely.line_locate_point(
         centerline, shapely.points(group["sign_x_coord"].values, group["sign_y_coord"].values)
     )
-    stops = sorted(group["position"].round(1).unique())
-    bounds = [0.0] + stops + [seg_len]
-
-    # Each sign governs the curb up to its neighbouring signs, or the end of the block
-    spans = []
-    for _, sign in group.iterrows():
+    records = group.to_dict("records")
+    described = []
+    for sign in records:
         pos = round(sign["position"], 1)
-        i = stops.index(pos) + 1
-        prev_stop, next_stop = bounds[i - 1], bounds[i + 1]
         direction = "both"
         if sign["arrow"] == "one_way" and sign["arrow_direction"] in COMPASS_VECTORS:
             tx, ty = tangent_at(centerline, pos)
             cx, cy = COMPASS_VECTORS[sign["arrow_direction"]]
             direction = "forward" if tx * cx + ty * cy > 0 else "backward"
-        start = pos if direction == "forward" else prev_stop
-        end = pos if direction == "backward" else next_stop
-        spans.append((start, end, sign))
+        described.append((pos, direction, sign["regulation"]))
+    spans = [(start, end, sign) for (start, end), sign in zip(sign_spans(described, seg_len), records)]
 
     cuts = sorted({b for s, e, _ in spans for b in (s, e)})
-    zones = []
+    pieces = []   # [start, end, signs, texts]; neighbours with the same rules become one
     for start, end in zip(cuts[:-1], cuts[1:]):
-        if end - start < MIN_ZONE_LENGTH_FT:
-            continue
         signs = [sign for s, e, sign in spans if s <= start and e >= end]
         if not signs:
             continue
         texts = list(dict.fromkeys(s["regulation"] for s in signs))
+        if pieces and pieces[-1][1] == start and set(pieces[-1][3]) == set(texts):
+            pieces[-1][1] = end
+            pieces[-1][2] += signs
+        else:
+            pieces.append([start, end, signs, texts])
+
+    zones = []
+    for start, end, signs, texts in pieces:
+        if end - start < MIN_ZONE_LENGTH_FT:
+            continue
         geom = substring(curb, start / seg_len, end / seg_len, normalized=True)
         if geom.geom_type != "LineString" or geom.is_empty:
             continue
@@ -221,7 +290,7 @@ def main():
     parser.add_argument("--rejects", default="rejected_signs.csv")
     args = parser.parse_args()
 
-    signs = load_signs(args.signs)
+    signs, invalid = load_signs(args.signs)
     lion = load_lion(args.lion, args.lion_layer)
     print(f"LION street segments: {len(lion):,}")
 
@@ -251,11 +320,14 @@ def main():
     if reasons:
         rejected = pd.concat([rejected] + reasons)
 
+    unplaced = len(rejected)
+    rejected = pd.concat([invalid, rejected])
+
     gdf = gpd.GeoDataFrame(zones, geometry="geometry", crs=NYC_STATE_PLANE).to_crs("EPSG:4326")
     gdf.to_file(args.out, driver="GeoJSON")
     rejected.drop(columns=["lion_idx"], errors="ignore").to_csv(args.rejects, index=False)
 
-    print(f"Sign records used: {len(signs) - len(rejected):,} | rejected: {len(rejected):,}")
+    print(f"Sign records used: {len(signs) - unplaced:,} | rejected: {len(rejected):,}")
     print(rejected["reject_reason"].value_counts().to_string())
     print(f"Success! {len(gdf):,} curb zones saved to {args.out}.")
 
