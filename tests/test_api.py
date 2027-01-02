@@ -54,12 +54,12 @@ def test_a_stay_ends_before_the_next_restriction(client):
         assert until is None or datetime.fromisoformat(until) >= datetime.fromisoformat("2026-07-14T09:00-04:00")
 
 
-def minutes_left(signs, minute, arrival):
-    """minutes_until_restricted for a made-up zone with these signs. Nothing is saved."""
+def ask_about(signs, question, *values):
+    """The answer to a question about zone -1, a made-up zone with these signs. Nothing is saved."""
     with psycopg.connect(DATABASE_URL) as conn:
         conn.execute("INSERT INTO zones SELECT -1, '', '', '', '', '', '', geom FROM zones LIMIT 1")
         conn.execute("INSERT INTO zone_signs SELECT -1, row_number() OVER (), id FROM signs WHERE text = ANY(%s)", (signs,))
-        found = conn.execute("SELECT minutes_until_restricted(-1, %s, %s::date)", (minute, arrival)).fetchone()[0]
+        found = conn.execute(question, values).fetchone()[0]
         conn.rollback()
     return found
 
@@ -76,7 +76,24 @@ FRIDAY_3PM, SUNDAY_3PM = 4 * 1440 + 900, 6 * 1440 + 900
     (["2 HMP 9AM-7PM EXCEPT SUNDAY"], FRIDAY_3PM, "2026-07-17", None),   # a meter is not a restriction
 ])
 def test_time_left_until_the_next_restriction(signs, minute, arrival, expected):
-    assert minutes_left(signs, minute, arrival) == expected
+    assert ask_about(signs, "SELECT minutes_until_restricted(-1, %s, %s::date)", minute, arrival) == expected
+
+
+SUMMER = "NO PARKING ANYTIME MAY 15 - SEPT 30"
+MONDAY_NIGHT = "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY MIDNIGHT-3AM"
+FRIDAY_11PM, SUNDAY_11PM = 4 * 1440 + 1380, 6 * 1440 + 1380
+
+
+@pytest.mark.parametrize("sign, minute, stay, arrival, expected", [
+    (SUMMER, FRIDAY_11PM, 60, "2027-05-14", "open"),          # gone by midnight, when the season starts
+    (SUMMER, FRIDAY_11PM, 120, "2027-05-14", "restricted"),   # still there when it starts
+    (SUMMER, FRIDAY_11PM, 120, "2027-05-07", "open"),
+    (SUMMER, 3 * 1440 + 1380, 120, "2027-09-30", "restricted"),   # its last hour
+    (MONDAY_NIGHT, SUNDAY_11PM, 60, "2027-05-16", "open"),
+    (MONDAY_NIGHT, SUNDAY_11PM, 120, "2027-05-16", "restricted"),   # into the next week
+])
+def test_a_stay_past_midnight_uses_the_next_days_season(sign, minute, stay, arrival, expected):
+    assert ask_about([sign], "SELECT status FROM zone_status(-1, %s, %s, %s::date)", minute, stay, arrival) == expected
 
 
 def test_the_api_serves_the_map_but_not_its_own_source(client):
@@ -116,7 +133,7 @@ def test_database_and_map_agree():
         for i, at in enumerate(moments):
             actual = conn.execute(
                 "SELECT status, label FROM unnest(%s::int[]) WITH ORDINALITY AS z(id, n), "
-                "zone_status(z.id, week_span(%s, 1), %s) ORDER BY n",
-                (list(zones), at["day"] * 1440 + at["minutes"], at["monthDay"])).fetchall()
+                "zone_status(z.id, %s, 1, %s::date) ORDER BY n",
+                (list(zones), at["day"] * 1440 + at["minutes"], f"2028-{at['monthDay'] // 100}-{at['monthDay'] % 100}")).fetchall()
             differences = [(curb, a, e[i]) for curb, a, e in zip(curbs, actual, expected) if list(a) != e[i]]
             assert not differences, (at, len(differences), differences[:3])

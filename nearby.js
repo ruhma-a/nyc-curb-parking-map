@@ -11,11 +11,14 @@
     .then(response => { button.hidden = !response.ok; })
     .catch(() => {});
 
-  // The next date that falls on the chosen weekday, today included, as the API's local New York time
+  // The next time it is the chosen weekday and hour, as the API's local New York time. The current hour counts
+  // as now; an hour that has already passed today means next week.
   function arrival() {
     const date = new Date();
     const today = (date.getDay() + 6) % 7;
-    date.setDate(date.getDate() + (selectedDay - today + 7) % 7);
+    const daysAhead = (selectedDay - today + 7) % 7;
+    const hasPassed = daysAhead === 0 && selectedHour < date.getHours();
+    date.setDate(date.getDate() + (hasPassed ? 7 : daysAhead));
     const pad = number => String(number).padStart(2, '0');
     return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}T${pad(selectedHour)}:00`;
   }
