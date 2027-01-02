@@ -17,7 +17,7 @@ SELECT z.id, z.borough, z.on_street, z.from_street, z.to_street, z.side,
        ST_AsGeoJSON(ST_Transform(z.geom, 4326), 6)::json AS geometry
 FROM here
 JOIN zones z ON ST_DWithin(z.geom, here.point, %(radius_m)s * %(feet_per_meter)s)
-CROSS JOIN LATERAL zone_status(z.id, week_span(%(minute)s, %(stay)s), %(month_day)s) s
+CROSS JOIN LATERAL zone_status(z.id, %(minute)s, %(stay)s, %(arrival)s) s
 WHERE s.status = ANY(%(statuses)s)
 ORDER BY ST_Distance(z.geom, here.point), z.id
 LIMIT %(limit)s
@@ -28,7 +28,6 @@ def nearby_params(lat, lng, at, radius_m, stay_minutes, statuses, limit):
     return {
         "lat": lat, "lng": lng, "radius_m": radius_m, "limit": limit, "statuses": statuses,
         "minute": at.weekday() * 1440 + at.hour * 60 + at.minute,
-        "month_day": at.month * 100 + at.day,
         "arrival": at.date(),
         "stay": max(stay_minutes, 1),
         "feet_per_meter": FEET_PER_METER,

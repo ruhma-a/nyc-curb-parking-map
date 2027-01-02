@@ -58,19 +58,30 @@ LANGUAGE sql IMMUTABLE AS $$
         END
 $$;
 
--- What a zone's signs say about parking during `span`. The strictest rule wins, as in evaluate() in rules.js.
-CREATE OR REPLACE FUNCTION zone_status(zone integer, span int4multirange, month_day integer)
+CREATE OR REPLACE FUNCTION month_day(day date) RETURNS integer
+LANGUAGE sql IMMUTABLE AS $$
+    SELECT extract(month FROM day)::int * 100 + extract(day FROM day)::int
+$$;
+
+-- What a zone's signs say about parking for `stay` minutes (at most a day) from `minute` of the week. The strictest
+-- rule wins, as in evaluate() in rules.js. The part of a stay after midnight is checked against the next day's
+-- season: at 11 PM on May 14, a two-hour stay runs into a rule for "MAY 15-SEP 15".
+DROP FUNCTION IF EXISTS zone_status(integer, int4multirange, integer);   -- an earlier version
+CREATE OR REPLACE FUNCTION zone_status(zone integer, minute integer, stay integer, arrival date)
 RETURNS TABLE (status text, label text)
 LANGUAGE sql STABLE AS $$
     SELECT coalesce(strictest.status, CASE WHEN has_rules THEN 'open' ELSE 'unknown' END),
            coalesce(strictest.label, CASE WHEN has_rules THEN 'Open parking' ELSE 'No parking rule on file' END)
-    FROM (SELECT EXISTS (SELECT FROM zone_signs JOIN sign_rules USING (sign_id) WHERE zone_id = zone) AS has_rules) r
+    FROM (SELECT EXISTS (SELECT FROM zone_signs JOIN sign_rules USING (sign_id) WHERE zone_id = zone) AS has_rules,
+                 least(stay, 1440 - minute % 1440) AS before_midnight) r
     LEFT JOIN LATERAL (
         SELECT sr.status, sr.label
         FROM zone_signs zs JOIN sign_rules sr USING (sign_id)
         WHERE zs.zone_id = zone
-          AND sr.week && span
-          AND in_season(sr.season_start, sr.season_end, month_day)
+          AND (sr.week && week_span(minute, before_midnight)
+                   AND in_season(sr.season_start, sr.season_end, month_day(arrival))
+               OR sr.week && week_span((minute + before_midnight) % 10080, stay - before_midnight)
+                   AND in_season(sr.season_start, sr.season_end, month_day(arrival + 1)))
         ORDER BY array_position(ARRAY['restricted', 'unknown', 'metered', 'open'], sr.status), zs.position, sr.position
         LIMIT 1
     ) strictest ON true
@@ -91,6 +102,5 @@ LANGUAGE sql STABLE AS $$
     WHERE zs.zone_id = zone
       AND sr.status = 'restricted'
       AND ahead * 1440 + lower(during) % 1440 >= minute % 1440
-      AND in_season(sr.season_start, sr.season_end,
-                    extract(month FROM arrival + ahead)::int * 100 + extract(day FROM arrival + ahead)::int)
+      AND in_season(sr.season_start, sr.season_end, month_day(arrival + ahead))
 $$;
