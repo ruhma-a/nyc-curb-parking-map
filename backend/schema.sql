@@ -76,12 +76,21 @@ LANGUAGE sql STABLE AS $$
     ) strictest ON true
 $$;
 
--- Minutes from `minute` until a restriction next starts, or NULL if the zone has none this season
-CREATE OR REPLACE FUNCTION minutes_until_restricted(zone integer, minute integer, month_day integer) RETURNS integer
+-- Minutes from `minute` until a restriction next starts, or NULL if none does in the coming week.
+-- Each rule is checked against the season on the day it would start, not on the day of arrival: on May 14,
+-- a rule for "MAY 15-SEP 15" starts tomorrow. A day is cut off at midnight so the season can begin there.
+DROP FUNCTION IF EXISTS minutes_until_restricted(integer, integer, integer);   -- an earlier version
+CREATE OR REPLACE FUNCTION minutes_until_restricted(zone integer, minute integer, arrival date) RETURNS integer
 LANGUAGE sql STABLE AS $$
-    SELECT min((lower(during) - minute + 10080) % 10080)
-    FROM zone_signs zs JOIN sign_rules sr USING (sign_id), unnest(sr.week) AS during
+    SELECT min(ahead * 1440 + lower(during) % 1440 - minute % 1440)
+    FROM zone_signs zs
+    JOIN sign_rules sr USING (sign_id)
+    CROSS JOIN generate_series(0, 7) AS ahead
+    CROSS JOIN LATERAL (SELECT (minute / 1440 + ahead) % 7 * 1440 AS midnight) today
+    CROSS JOIN LATERAL unnest(sr.week * int4multirange(int4range(midnight, midnight + 1440))) AS during
     WHERE zs.zone_id = zone
       AND sr.status = 'restricted'
-      AND in_season(sr.season_start, sr.season_end, month_day)
+      AND ahead * 1440 + lower(during) % 1440 >= minute % 1440
+      AND in_season(sr.season_start, sr.season_end,
+                    extract(month FROM arrival + ahead)::int * 100 + extract(day FROM arrival + ahead)::int)
 $$;

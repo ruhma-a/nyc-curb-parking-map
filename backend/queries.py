@@ -11,7 +11,7 @@ SELECT z.id, z.borough, z.on_street, z.from_street, z.to_street, z.side,
        round((ST_Distance(z.geom, here.point) / %(feet_per_meter)s)::numeric, 1)::float AS distance_m,
        round((ST_Length(z.geom) / %(feet_per_meter)s)::numeric, 1)::float AS length_m,
        CASE WHEN s.status IN ('open', 'metered')
-            THEN minutes_until_restricted(z.id, %(minute)s, %(month_day)s) END AS minutes_left,
+            THEN minutes_until_restricted(z.id, %(minute)s, %(arrival)s) END AS minutes_left,
        ARRAY(SELECT text FROM zone_signs zs JOIN signs ON signs.id = zs.sign_id
              WHERE zs.zone_id = z.id ORDER BY zs.position) AS signs,
        ST_AsGeoJSON(ST_Transform(z.geom, 4326), 6)::json AS geometry
@@ -29,6 +29,7 @@ def nearby_params(lat, lng, at, radius_m, stay_minutes, statuses, limit):
         "lat": lat, "lng": lng, "radius_m": radius_m, "limit": limit, "statuses": statuses,
         "minute": at.weekday() * 1440 + at.hour * 60 + at.minute,
         "month_day": at.month * 100 + at.day,
+        "arrival": at.date(),
         "stay": max(stay_minutes, 1),
         "feet_per_meter": FEET_PER_METER,
     }

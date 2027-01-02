@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check curbs by hand</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 24px 16px 60px; max-width: 860px; font: 16px/1.5 system-ui, sans-serif; color: #0f172a; background: #f8fafc; }
+    h1 { font-size: 20px; margin: 0; }
+    h2 { font-size: 22px; margin: 16px 0 4px; }
+    #map { height: 380px; margin: 12px 0; border: 2px solid #0f172a; border-radius: 10px; }
+    button, .link { display: inline-block; font: inherit; min-height: 44px; padding: 8px 14px; border: 1.5px solid #334155; border-radius: 8px; background: #fff; color: inherit; cursor: pointer; text-decoration: none; }
+    button[aria-pressed="true"], .primary { background: #0f172a; color: #fff; }
+    :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .key { display: inline-block; width: 22px; height: 8px; margin-right: 8px; border-radius: 2px; }
+  </style>
+</head>
+<body>
+  <h1>Check curbs by hand: <span id="progress"></span></h1>
+  <details open>
+    <summary>How to check</summary>
+    <p>Open Street View, turn to the side of the street named below, and compare the signs there with the list.
+      Small differences in hours can mean the sign was replaced after the photo; judge where the signs are, not what
+      changed since. If you cannot see the signs, choose "Can't tell". Those are left out of the score.</p>
+  </details>
+
+  <h2 id="title"></h2>
+  <div id="where"></div>
+  <div id="map" role="application" aria-label="Map of the curb"></div>
+  <div id="zones"></div>
+  <div class="row"><a id="street-view" class="link primary" target="_blank" rel="noopener">Open Street View</a></div>
+  <div id="answers" class="row" role="group" aria-label="Are the signs on the right curb?"></div>
+  <div class="row">
+    <button type="button" id="back">Back</button>
+    <button type="button" id="skip">Skip</button>
+    <button type="button" id="download">Download answers</button>
+  </div>
+  <p>Answers are kept in this browser as you go. You can stop at any point and score what you have. Save the download
+    as <code>eval/blocks.human.json</code> and run <code>python eval/score_blocks.py eval/blocks.human.json --write</code>.</p>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // The names are the keys score_blocks.py counts
+    const ANSWERS = {
+      right: 'Right curb', extent: 'Right curb, wrong stretch', side: 'Wrong side',
+      block: 'Wrong block or street', unclear: "Can't tell"
+    };
+    const COLORS = ['#b91c1c', '#1d4ed8', '#047857', '#b45309', '#7c3aed', '#0e7490'];
+    const SIDES = { N: 'North', S: 'South', E: 'East', W: 'West' };
+    const STORE = 'curb-block-answers';
+    const answers = JSON.parse(localStorage.getItem(STORE) || '{}');
+    const byId = id => document.getElementById(id);
+    let blocks = [];
+    let at = 0;
+
+    const map = L.map('map');
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 20, maxNativeZoom: 19, attribution: 'Imagery &copy; Esri'
+    }).addTo(map);
+    const drawn = L.featureGroup().addTo(map);
+
+    function open(index) {
+      at = Math.max(0, Math.min(blocks.length - 1, index));
+      const block = blocks[at];
+      byId('progress').textContent = `${at + 1} of ${blocks.length} (${Object.keys(answers).length} done)`;
+      byId('title').textContent = `${block.street}, ${SIDES[block.side]} side`;
+      byId('where').textContent = `${block.from} to ${block.to}, ${block.borough}`;
+
+      drawn.clearLayers();
+      byId('zones').replaceChildren(...block.zones.map((zone, i) => {
+        const color = COLORS[i % COLORS.length];
+        L.polyline(zone.line.map(([lng, lat]) => [lat, lng]), { color, weight: 7 }).addTo(drawn);
+        const line = document.createElement('div');
+        const key = document.createElement('span');
+        key.className = 'key';
+        key.style.background = color;
+        line.append(key, zone.signs.join(' + '));
+        return line;
+      }));
+      map.fitBounds(drawn.getBounds(), { padding: [40, 40], maxZoom: 19 });
+
+      const zone = block.zones[Math.floor(block.zones.length / 2)].line;
+      const [lng, lat] = zone[Math.floor(zone.length / 2)];
+      byId('street-view').href = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}`;
+
+      byId('answers').replaceChildren(...Object.entries(ANSWERS).map(([name, text]) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = text;
+        button.setAttribute('aria-pressed', answers[block.id] === name);
+        button.addEventListener('click', () => {
+          answers[block.id] = name;
+          localStorage.setItem(STORE, JSON.stringify(answers));
+          open(at + 1);
+        });
+        return button;
+      }));
+    }
+
+    byId('back').addEventListener('click', () => open(at - 1));
+    byId('skip').addEventListener('click', () => open(at + 1));
+    byId('download').addEventListener('click', () => {
+      const labeler = prompt('Your name, for the report:');
+      if (!labeler) return;
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(new Blob([JSON.stringify({ labeler, answers }, null, 1)], { type: 'application/json' }));
+      link.download = 'blocks.human.json';
+      link.click();
+    });
+
+    fetch('blocks.json')
+      .then(response => response.json())
+      .then(sample => {
+        blocks = sample.blocks;
+        const firstOpen = blocks.findIndex(block => !answers[block.id]);
+        open(firstOpen === -1 ? 0 : firstOpen);
+      })
+      .catch(() => { byId('title').textContent = 'Serve the project folder first: python -m http.server 8000'; });
+  </script>
+</body>
+</html>

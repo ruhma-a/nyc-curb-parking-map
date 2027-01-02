@@ -1,0 +1,9878 @@
+{
+ "seed": 20270101,
+ "blocks": [
+  {
+   "id": "0056065-S",
+   "borough": "Queens",
+   "street": "85 AVENUE",
+   "from": "123 STREET",
+   "to": "124 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.828551,
+       40.70366
+      ],
+      [
+       -73.827667,
+       40.703879
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 10AM-11:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0041872-W",
+   "borough": "Brooklyn",
+   "street": "EAST 43 STREET",
+   "from": "LINDEN BOULEVARD",
+   "to": "LENOX ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.937572,
+       40.654913
+      ],
+      [
+       -73.93741,
+       40.653383
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0117488-N",
+   "borough": "Queens",
+   "street": "58 AVENUE",
+   "from": "223 STREET",
+   "to": "SPRINGFIELD BOULEVARD",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.757421,
+       40.751045
+      ],
+      [
+       -73.757305,
+       40.751074
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.757305,
+       40.751074
+      ],
+      [
+       -73.756838,
+       40.751191
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "DAY - DAY XYY-XYY (FOR BUS STOP ONLY)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.756838,
+       40.751191
+      ],
+      [
+       -73.755913,
+       40.751422
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "DAY - DAY XYY-XYY (FOR BUS STOP ONLY)",
+      "NO STANDING (FOR BUS STOP ONLY)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.755913,
+       40.751422
+      ],
+      [
+       -73.755486,
+       40.751529
+      ]
+     ],
+     "signs": [
+      "DAY - DAY XYY-XYY (FOR BUS STOP ONLY)",
+      "NO STANDING (FOR BUS STOP ONLY)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.755486,
+       40.751529
+      ],
+      [
+       -73.755331,
+       40.751568
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0310741-S",
+   "borough": "Manhattan",
+   "street": "WEST 115 STREET",
+   "from": "MANHATTAN AVENUE",
+   "to": "MORNINGSIDE AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.957342,
+       40.804319
+      ],
+      [
+       -73.957963,
+       40.804556
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0131019-N",
+   "borough": "Queens",
+   "street": "EXETER STREET",
+   "from": "68 AVENUE",
+   "to": "YELLOWSTONE BOULEVARD",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.854569,
+       40.720079
+      ],
+      [
+       -73.854067,
+       40.719897
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0108473-W",
+   "borough": "Staten Island",
+   "street": "CLOVE ROAD",
+   "from": "CORNELL AVENUE",
+   "to": "DISSOSWAY PLACE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.124351,
+       40.630861
+      ],
+      [
+       -74.124054,
+       40.63042
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0071742-W",
+   "borough": "Bronx",
+   "street": "GRANT AVENUE",
+   "from": "EAST 162 STREET",
+   "to": "EAST 163 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.918922,
+       40.826828
+      ],
+      [
+       -73.918518,
+       40.827563
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0034968-N",
+   "borough": "Brooklyn",
+   "street": "NORTH 10 STREET",
+   "from": "WYTHE AVENUE",
+   "to": "KENT AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.959902,
+       40.72201
+      ],
+      [
+       -73.958614,
+       40.721212
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0189220-S",
+   "borough": "Brooklyn",
+   "street": "SEAVIEW AVENUE",
+   "from": "ROCKAWAY PARKWAY",
+   "to": "EAST 102 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.889599,
+       40.633811
+      ],
+      [
+       -73.888789,
+       40.634336
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0090906-N",
+   "borough": "Queens",
+   "street": "73 AVENUE",
+   "from": "168 STREET",
+   "to": "167 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.801845,
+       40.728235
+      ],
+      [
+       -73.801459,
+       40.728278
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9004379-S",
+   "borough": "Bronx",
+   "street": "WATSON AVENUE",
+   "from": "ROSEDALE AVENUE",
+   "to": "BEACH AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.867391,
+       40.827468
+      ],
+      [
+       -73.867252,
+       40.827487
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0043192-N",
+   "borough": "Brooklyn",
+   "street": "FULTON STREET",
+   "from": "LEWIS AVENUE",
+   "to": "LEWIS AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.934867,
+       40.679641
+      ],
+      [
+       -73.934346,
+       40.679611
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0314382-N",
+   "borough": "Manhattan",
+   "street": "WEST 90 STREET",
+   "from": "BROADWAY",
+   "to": "AMSTERDAM AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.974059,
+       40.790676
+      ],
+      [
+       -73.974306,
+       40.790781
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.974306,
+       40.790781
+      ],
+      [
+       -73.974435,
+       40.790835
+      ]
+     ],
+     "signs": [
+      "NLZ (SYMBOL) LOADING ONLY MONDAY-FRIDAY 8AM-6PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0294574-N",
+   "borough": "Manhattan",
+   "street": "EAST 33 STREET",
+   "from": "1 AVENUE",
+   "to": "2 AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.975894,
+       40.743977
+      ],
+      [
+       -73.975333,
+       40.743739
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.975333,
+       40.743739
+      ],
+      [
+       -73.975185,
+       40.743676
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 10AM-11:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.975185,
+       40.743676
+      ],
+      [
+       -73.974958,
+       40.74358
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.974958,
+       40.74358
+      ],
+      [
+       -73.973967,
+       40.743158
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 10AM-11:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0035092-E",
+   "borough": "Brooklyn",
+   "street": "DRIGGS AVENUE",
+   "from": "NORTH 10 STREET",
+   "to": "NORTH 9 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.954614,
+       40.718667
+      ],
+      [
+       -73.954789,
+       40.718505
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.954789,
+       40.718505
+      ],
+      [
+       -73.955209,
+       40.718114
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0072551-S",
+   "borough": "Manhattan",
+   "street": "DYCKMAN STREET",
+   "from": "STAFF STREET",
+   "to": "HENSHAW STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.929574,
+       40.867364
+      ],
+      [
+       -73.92963,
+       40.86741
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.92963,
+       40.86741
+      ],
+      [
+       -73.930045,
+       40.867753
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0016375-S",
+   "borough": "Staten Island",
+   "street": "WALL STREET",
+   "from": "BELMONT PLACE",
+   "to": "ST MARKS PLACE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.079116,
+       40.643315
+      ],
+      [
+       -74.079889,
+       40.64295
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO DEPT OF EDUCATION SCHOOL DAYS 7AM-4PM (PUBLIC SCHOOL SIGN)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0081873-W",
+   "borough": "Queens",
+   "street": "98 STREET",
+   "from": "CHRISTIE AVENUE",
+   "to": "55 AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.863582,
+       40.740674
+      ],
+      [
+       -73.863512,
+       40.740502
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.863512,
+       40.740502
+      ],
+      [
+       -73.863267,
+       40.739901
+      ]
+     ],
+     "signs": [
+      "NO PARKING MONDAY-FRIDAY 8AM-6PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.863267,
+       40.739901
+      ],
+      [
+       -73.862917,
+       40.739045
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0164371-W",
+   "borough": "Manhattan",
+   "street": "LUDLOW STREET",
+   "from": "EAST HOUSTON STREET",
+   "to": "STANTON STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.987812,
+       40.721247
+      ],
+      [
+       -73.987581,
+       40.721705
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-MIDNIGHT EXCEPT SUNDAY",
+      "MOON & STARS (SYMBOLS) NO STANDING MIDNIGHT-6AM ALL DAYS"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.987581,
+       40.721705
+      ],
+      [
+       -73.987528,
+       40.721811
+      ]
+     ],
+     "signs": [
+      "NO STANDING HOTEL LOADING ZONE",
+      "2 HMP 9AM-MIDNIGHT EXCEPT SUNDAY",
+      "MOON & STARS (SYMBOLS) NO STANDING MIDNIGHT-6AM ALL DAYS"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.987528,
+       40.721811
+      ],
+      [
+       -73.987401,
+       40.722062
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-MIDNIGHT EXCEPT SUNDAY",
+      "MOON & STARS (SYMBOLS) NO STANDING MIDNIGHT-6AM ALL DAYS"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.987401,
+       40.722062
+      ],
+      [
+       -73.987347,
+       40.722169
+      ]
+     ],
+     "signs": [
+      "TRUCK (SYMBOL) TRUCK LOADING ONLY 7AM-7PM EXCEPT SUNDAY",
+      "2 HMP 7PM-MIDNIGHT EXEPT SUNDAY",
+      "MOON & STARS (SYMBOLS) NO STANDING MIDNIGHT-6AM ALL DAYS"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.987347,
+       40.722169
+      ],
+      [
+       -73.987308,
+       40.722247
+      ]
+     ],
+     "signs": [
+      "MOON & STARS (SYMBOLS) NO STANDING MIDNIGHT-6AM ALL DAYS"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.987308,
+       40.722247
+      ],
+      [
+       -73.987228,
+       40.722405
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0042017-N",
+   "borough": "Brooklyn",
+   "street": "GLENWOOD ROAD",
+   "from": "UTICA AVENUE",
+   "to": "EAST 46 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.93056,
+       40.635123
+      ],
+      [
+       -73.929631,
+       40.635181
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0025065-W",
+   "borough": "Brooklyn",
+   "street": "WEST 7 STREET",
+   "from": "AVENUE U",
+   "to": "AVENUE T",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.97897,
+       40.598601
+      ],
+      [
+       -73.97867,
+       40.597013
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.97867,
+       40.597013
+      ],
+      [
+       -73.978607,
+       40.596681
+      ]
+     ],
+     "signs": [
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.978607,
+       40.596681
+      ],
+      [
+       -73.978552,
+       40.596389
+      ]
+     ],
+     "signs": [
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM",
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0021409-W",
+   "borough": "Brooklyn",
+   "street": "PROSPECT PARK WEST",
+   "from": "19 STREET",
+   "to": "20 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.983506,
+       40.657191
+      ],
+      [
+       -73.983755,
+       40.656954
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.983755,
+       40.656954
+      ],
+      [
+       -73.983819,
+       40.656893
+      ]
+     ],
+     "signs": [
+      "NO PARKING MONDAY-FRIDAY 7AM-7PM",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.983819,
+       40.656893
+      ],
+      [
+       -73.984092,
+       40.656632
+      ]
+     ],
+     "signs": [
+      "NO PARKING MONDAY-FRIDAY 7AM-7PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0017596-N",
+   "borough": "Brooklyn",
+   "street": "WAKEMAN PLACE",
+   "from": "COLONIAL ROAD",
+   "to": "RIDGE BOULEVARD",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.027685,
+       40.639915
+      ],
+      [
+       -74.026931,
+       40.639467
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0066122-E",
+   "borough": "Brooklyn",
+   "street": "PORTER AVENUE",
+   "from": "DIVISION PLACE",
+   "to": "LOMBARDY STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.935233,
+       40.722331
+      ],
+      [
+       -73.935538,
+       40.723004
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0055118-N",
+   "borough": "Queens",
+   "street": "SUTTER AVENUE",
+   "from": "122 PLACE",
+   "to": "122 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.816952,
+       40.673741
+      ],
+      [
+       -73.816686,
+       40.673692
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0088018-S",
+   "borough": "Bronx",
+   "street": "EAST 213 STREET",
+   "from": "BARNES AVENUE",
+   "to": "BRONXWOOD AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.859299,
+       40.87769
+      ],
+      [
+       -73.856803,
+       40.876888
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0119259-W",
+   "borough": "Manhattan",
+   "street": "LAUREL HILL TERRACE",
+   "from": "AMSTERDAM AVENUE",
+   "to": "WEST 187 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.927065,
+       40.852159
+      ],
+      [
+       -73.927727,
+       40.852446
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0008547-S",
+   "borough": "Staten Island",
+   "street": "CASWELL AVENUE",
+   "from": "WILLOW ROAD EAST",
+   "to": "WILLOWBROOK ROAD",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.150132,
+       40.615023
+      ],
+      [
+       -74.150418,
+       40.615088
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028425-E",
+   "borough": "Brooklyn",
+   "street": "FLATBUSH AVENUE",
+   "from": "NEWKIRK AVENUE",
+   "to": "AVENUE D",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.955558,
+       40.64055
+      ],
+      [
+       -73.954687,
+       40.639671
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY THURSDAY SATURDAY 3AM-6AM",
+      "NO STANDING MONDAY-FRIDAY 7AM-10AM",
+      "2 HMP MONDAY-FRIDAY 10AM-7PM SATURDAY 8AM-7PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9001975-W",
+   "borough": "Brooklyn",
+   "street": "WEST 23 STREET",
+   "from": "NEPTUNE AVENUE",
+   "to": "MERMAID AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.990168,
+       40.576255
+      ],
+      [
+       -73.990154,
+       40.576179
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO POLICE DEPARTMENT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9003904-W",
+   "borough": "Manhattan",
+   "street": "ST NICHOLAS AVENUE",
+   "from": "WEST 120 STREET",
+   "to": "WEST 119 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.952912,
+       40.805985
+      ],
+      [
+       -73.952955,
+       40.806706
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0132313-W",
+   "borough": "Queens",
+   "street": "SELFRIDGE STREET",
+   "from": "KESSEL STREET",
+   "to": "NANSEN STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.856874,
+       40.714371
+      ],
+      [
+       -73.856807,
+       40.713819
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0021373-W",
+   "borough": "Brooklyn",
+   "street": "14 AVENUE",
+   "from": "39 STREET",
+   "to": "38 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.983668,
+       40.639791
+      ],
+      [
+       -73.983927,
+       40.639544
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.983927,
+       40.639544
+      ],
+      [
+       -73.984147,
+       40.639334
+      ]
+     ],
+     "signs": [
+      "NO PARKING 8AM-6PM ALL DAYS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0087885-E",
+   "borough": "Bronx",
+   "street": "BRONXWOOD AVENUE",
+   "from": "EAST 211 STREET",
+   "to": "TILDEN STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.859977,
+       40.876246
+      ],
+      [
+       -73.859809,
+       40.876548
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.859809,
+       40.876548
+      ],
+      [
+       -73.859652,
+       40.876828
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0070468-E",
+   "borough": "Bronx",
+   "street": "WALNUT AVENUE",
+   "from": "EAST 136 STREET",
+   "to": "EAST 138 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.909623,
+       40.801599
+      ],
+      [
+       -73.909486,
+       40.801735
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY MIDNIGHT-3AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.909486,
+       40.801735
+      ],
+      [
+       -73.909212,
+       40.802006
+      ]
+     ],
+     "signs": [
+      "NO PARKING MONDAY-FRIDAY 6AM-6PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY MIDNIGHT-3AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.909212,
+       40.802006
+      ],
+      [
+       -73.909046,
+       40.802171
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0076590-N",
+   "borough": "Queens",
+   "street": "DENMAN STREET",
+   "from": "LAMONT AVENUE",
+   "to": "WHITNEY AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.874872,
+       40.7467
+      ],
+      [
+       -73.872817,
+       40.745786
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0058806-S",
+   "borough": "Queens",
+   "street": "ROCKAWAY BOULEVARD",
+   "from": "144 STREET",
+   "to": "145 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.794679,
+       40.67366
+      ],
+      [
+       -73.793766,
+       40.67358
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) FRIDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0127521-E",
+   "borough": "Brooklyn",
+   "street": "NEW YORK AVENUE",
+   "from": "EMPIRE BOULEVARD",
+   "to": "MONTGOMERY STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.948124,
+       40.664834
+      ],
+      [
+       -73.948161,
+       40.6644
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO POLICE DEPARTMENT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0343701-S",
+   "borough": "Queens",
+   "street": "ROOSEVELT AVENUE",
+   "from": "70 STREET",
+   "to": "72 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.894155,
+       40.746502
+      ],
+      [
+       -73.894148,
+       40.746503
+      ]
+     ],
+     "signs": [
+      "2 HMP 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.894074,
+       40.74651
+      ],
+      [
+       -73.893578,
+       40.746559
+      ]
+     ],
+     "signs": [
+      "2 HMP 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028746-W",
+   "borough": "Brooklyn",
+   "street": "NEW YORK AVENUE",
+   "from": "PARKSIDE AVENUE",
+   "to": "CLARKSON AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.947332,
+       40.656345
+      ],
+      [
+       -73.947238,
+       40.655588
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0263776-N",
+   "borough": "Bronx",
+   "street": "RANDALL AVENUE",
+   "from": "HAVEMEYER AVENUE",
+   "to": "CASTLE HILL AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.846128,
+       40.819313
+      ],
+      [
+       -73.845858,
+       40.819349
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0012390-S",
+   "borough": "Staten Island",
+   "street": "VICTORY BOULEVARD",
+   "from": "WINTHROP PLACE",
+   "to": "SOMMERS LANE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.120655,
+       40.61317
+      ],
+      [
+       -74.121397,
+       40.61311
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0327907-S",
+   "borough": "Manhattan",
+   "street": "EAST HOUSTON STREET",
+   "from": "ESSEX STREET",
+   "to": "NORFOLK STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.986366,
+       40.722089
+      ],
+      [
+       -73.985938,
+       40.721963
+      ]
+     ],
+     "signs": [
+      "2 HMP 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0179039-S",
+   "borough": "Queens",
+   "street": "78 AVENUE",
+   "from": "162 STREET",
+   "to": "164 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.806108,
+       40.722706
+      ],
+      [
+       -73.804758,
+       40.722845
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 10:30AM-NOON"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0130681-N",
+   "borough": "Queens",
+   "street": "30 AVENUE",
+   "from": "93 STREET",
+   "to": "92 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.876475,
+       40.761589
+      ],
+      [
+       -73.875995,
+       40.761502
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0113867-S",
+   "borough": "Queens",
+   "street": "41 AVENUE",
+   "from": "103 STREET",
+   "to": "104 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.862934,
+       40.748809
+      ],
+      [
+       -73.862383,
+       40.748975
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.862383,
+       40.748975
+      ],
+      [
+       -73.861914,
+       40.749116
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-9AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.861914,
+       40.749116
+      ],
+      [
+       -73.861389,
+       40.749274
+      ]
+     ],
+     "signs": [
+      "NO PARKING 7AM-7PM ALL DAYS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0127621-S",
+   "borough": "Manhattan",
+   "street": "EAST 64 STREET",
+   "from": "1 AVENUE",
+   "to": "YORK AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.959721,
+       40.762704
+      ],
+      [
+       -73.959245,
+       40.762504
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0025133-W",
+   "borough": "Brooklyn",
+   "street": "WEST 3 STREET",
+   "from": "COBECK COURT",
+   "to": "AVENUE Y",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.972657,
+       40.588113
+      ],
+      [
+       -73.972519,
+       40.587394
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0020232-E",
+   "borough": "Brooklyn",
+   "street": "21 AVENUE",
+   "from": "74 STREET",
+   "to": "73 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.988299,
+       40.610639
+      ],
+      [
+       -73.988877,
+       40.61008
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0160688-W",
+   "borough": "Staten Island",
+   "street": "OCEAN AVENUE",
+   "from": "FR CAPODANNO BOULEVARD",
+   "to": "DRURY AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.062917,
+       40.595271
+      ],
+      [
+       -74.062844,
+       40.595186
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0036276-N",
+   "borough": "Manhattan",
+   "street": "EAST 60 STREET",
+   "from": "3 AVENUE",
+   "to": "LEXINGTON AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.967696,
+       40.762894
+      ],
+      [
+       -73.96711,
+       40.762647
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.96711,
+       40.762647
+      ],
+      [
+       -73.966097,
+       40.762221
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0314609-W",
+   "borough": "Bronx",
+   "street": "DAVIDSON AVENUE",
+   "from": "WEST 182 STREET",
+   "to": "BUCHANAN PLACE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.905715,
+       40.857418
+      ],
+      [
+       -73.905468,
+       40.857823
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0090329-E",
+   "borough": "Queens",
+   "street": "150 STREET",
+   "from": "JEWEL AVENUE",
+   "to": "MELBOURNE AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.819506,
+       40.731964
+      ],
+      [
+       -73.819165,
+       40.731302
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8AM-9AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0007502-S",
+   "borough": "Staten Island",
+   "street": "LEEDS STREET",
+   "from": "GUYON AVENUE",
+   "to": "ISABELLA AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.124348,
+       40.56316
+      ],
+      [
+       -74.12446,
+       40.563056
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0081664-E",
+   "borough": "Queens",
+   "street": "63 DRIVE",
+   "from": "FITCHETT STREET",
+   "to": "CARLTON STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.866437,
+       40.723578
+      ],
+      [
+       -73.86603,
+       40.724221
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0128351-E",
+   "borough": "Brooklyn",
+   "street": "EAST 86 STREET",
+   "from": "AVENUE B",
+   "to": "RALPH AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.920162,
+       40.648493
+      ],
+      [
+       -73.919192,
+       40.647671
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0021450-W",
+   "borough": "Brooklyn",
+   "street": "15 AVENUE",
+   "from": "37 STREET",
+   "to": "38 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.980777,
+       40.639125
+      ],
+      [
+       -73.981362,
+       40.638561
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0003175-W",
+   "borough": "Staten Island",
+   "street": "HILLIS STREET",
+   "from": "ANNADALE ROAD",
+   "to": "AMBOY ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.177961,
+       40.538677
+      ],
+      [
+       -74.177836,
+       40.538528
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9017022-N",
+   "borough": "Manhattan",
+   "street": "WEST 34 STREET",
+   "from": "7 AVENUE",
+   "to": "8 AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.992154,
+       40.751707
+      ],
+      [
+       -73.992785,
+       40.751973
+      ]
+     ],
+     "signs": [
+      "NO PARKING 7PM-MIDNIGHT ALL DAYS",
+      "NO STANDING MONDAY-FRIDAY 7AM-7PM SATURDAY & SUNDAY 1PM-7PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.992785,
+       40.751973
+      ],
+      [
+       -73.993426,
+       40.752243
+      ]
+     ],
+     "signs": [
+      "NO STANDING /BUS & HANDICAP(SYMBOL) HARDHAT (SYMBOL) TEMPORARY CONSTRUCTION REGULATION (FUTURE PHONE) REVISED 6-30-99 FOR SIZE 18\"X 34\" REV.#2 6-4-02 (18\" X 36\")",
+      "LOCAL 2 ROUTE BUS RIDER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0312582-S",
+   "borough": "Queens",
+   "street": "123 AVENUE",
+   "from": "141 STREET",
+   "to": "142 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.799831,
+       40.674808
+      ],
+      [
+       -73.798981,
+       40.674733
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0046888-E",
+   "borough": "Brooklyn",
+   "street": "EAST 108 STREET",
+   "from": "FLATLANDS 8 STREET",
+   "to": "AVENUE N",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.884006,
+       40.641311
+      ],
+      [
+       -73.883391,
+       40.640761
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0181839-N",
+   "borough": "Queens",
+   "street": "JAMAICA AVENUE",
+   "from": "220 STREET",
+   "to": "SPRINGFIELD BOULEVARD",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.735226,
+       40.718562
+      ],
+      [
+       -73.734413,
+       40.718966
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0035728-N",
+   "borough": "Queens",
+   "street": "50 AVENUE",
+   "from": "27 STREET",
+   "to": "25 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.944209,
+       40.740862
+      ],
+      [
+       -73.943807,
+       40.740786
+      ]
+     ],
+     "signs": [
+      "NO PARKING MONDAY-FRIDAY 8AM-7PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0022678-N",
+   "borough": "Brooklyn",
+   "street": "BUTLER STREET",
+   "from": "NEVINS STREET",
+   "to": "BOND STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.987832,
+       40.682531
+      ],
+      [
+       -73.986842,
+       40.682143
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0073581-W",
+   "borough": "Queens",
+   "street": "60 LANE",
+   "from": "60 ROAD",
+   "to": "60 AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.903751,
+       40.716736
+      ],
+      [
+       -73.903563,
+       40.716064
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0310901-S",
+   "borough": "Manhattan",
+   "street": "EAST 93 STREET",
+   "from": "3 AVENUE",
+   "to": "LEXINGTON AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.951718,
+       40.783628
+      ],
+      [
+       -73.951544,
+       40.783554
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9001678-E",
+   "borough": "Bronx",
+   "street": "ST ANNS AVENUE",
+   "from": "EAST 135 STREET",
+   "to": "EAST 137 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.918136,
+       40.805744
+      ],
+      [
+       -73.917886,
+       40.806097
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0043355-N",
+   "borough": "Brooklyn",
+   "street": "EAST NEW YORK AVENUE",
+   "from": "BUFFALO AVENUE",
+   "to": "ROCHESTER AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.926425,
+       40.665574
+      ],
+      [
+       -73.926025,
+       40.665749
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0036662-E",
+   "borough": "Manhattan",
+   "street": "1 AVENUE",
+   "from": "EAST 70 STREET",
+   "to": "EAST 71 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.956846,
+       40.766447
+      ],
+      [
+       -73.956634,
+       40.766735
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "REAL TIME PUBLIC INFORMATION BOX (FOR FULL TIME BUS STOPS)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.956634,
+       40.766735
+      ],
+      [
+       -73.956486,
+       40.766935
+      ]
+     ],
+     "signs": [
+      "2 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 9AM-7PM",
+      "NO STANDING MONDAY-FRIDAY 7AM-9AM",
+      "2 HMP SATURDAY 9AM-7PM",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "REAL TIME PUBLIC INFORMATION BOX (FOR FULL TIME BUS STOPS)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.956486,
+       40.766935
+      ],
+      [
+       -73.956385,
+       40.767072
+      ]
+     ],
+     "signs": [
+      "2 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 9AM-7PM",
+      "NO STANDING MONDAY-FRIDAY 7AM-9AM",
+      "2 HMP SATURDAY 9AM-7PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0167313-S",
+   "borough": "Brooklyn",
+   "street": "CHURCH AVENUE",
+   "from": "EAST 92 STREET",
+   "to": "EAST 93 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.918421,
+       40.653699
+      ],
+      [
+       -73.918081,
+       40.653921
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9AM-10:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.918081,
+       40.653921
+      ],
+      [
+       -73.917782,
+       40.654116
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0076737-N",
+   "borough": "Queens",
+   "street": "ELMHURST AVENUE",
+   "from": "93 STREET",
+   "to": "94 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.874038,
+       40.750456
+      ],
+      [
+       -73.873145,
+       40.750778
+      ]
+     ],
+     "signs": [
+      "2 HMP 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY TUESDAY THURSDAY FRIDAY 7:30AM-8AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9006769-N",
+   "borough": "Manhattan",
+   "street": "EAST 99 STREET",
+   "from": "PARK AVENUE",
+   "to": "MADISON AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.9522,
+       40.789006
+      ],
+      [
+       -73.951226,
+       40.78859
+      ]
+     ],
+     "signs": [
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9009724-W",
+   "borough": "Queens",
+   "street": "59 STREET",
+   "from": "47 AVENUE",
+   "to": "LAUREL HILL BOULEVARD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.906452,
+       40.740411
+      ],
+      [
+       -73.906477,
+       40.73987
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0076726-W",
+   "borough": "Queens",
+   "street": "94 STREET",
+   "from": "ROOSEVELT AVENUE",
+   "to": "ASKE STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.872209,
+       40.747865
+      ],
+      [
+       -73.872208,
+       40.747861
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM",
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.872208,
+       40.747861
+      ],
+      [
+       -73.872122,
+       40.747474
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0041698-S",
+   "borough": "Brooklyn",
+   "street": "AVENUE K",
+   "from": "EAST 82 STREET",
+   "to": "EAST 83 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.908083,
+       40.633138
+      ],
+      [
+       -73.90737,
+       40.6336
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0054728-E",
+   "borough": "Queens",
+   "street": "115 STREET",
+   "from": "LIBERTY AVENUE",
+   "to": "103 AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.827811,
+       40.686009
+      ],
+      [
+       -73.827687,
+       40.685758
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0111692-W",
+   "borough": "Bronx",
+   "street": "EAST TREMONT AVENUE",
+   "from": "WHITTEMORE AVENUE",
+   "to": "BRUCKNER BOULEVARD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.82865,
+       40.833555
+      ],
+      [
+       -73.828641,
+       40.833541
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.828641,
+       40.833541
+      ],
+      [
+       -73.828453,
+       40.833248
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0043499-W",
+   "borough": "Brooklyn",
+   "street": "BUFFALO AVENUE",
+   "from": "BERGEN STREET",
+   "to": "ST MARKS AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.925063,
+       40.67474
+      ],
+      [
+       -73.92515,
+       40.673848
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0041681-E",
+   "borough": "Brooklyn",
+   "street": "PAERDEGAT AVENUE NORTH",
+   "from": "PAERDEGAT 5 STREET",
+   "to": "PAERDEGAT 6 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.909812,
+       40.630522
+      ],
+      [
+       -73.908999,
+       40.630157
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0029869-E",
+   "borough": "Brooklyn",
+   "street": "MARCY AVENUE",
+   "from": "MACON STREET",
+   "to": "HALSEY STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.946524,
+       40.682187
+      ],
+      [
+       -73.946481,
+       40.681972
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.946481,
+       40.681972
+      ],
+      [
+       -73.94638,
+       40.681455
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM",
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0167543-W",
+   "borough": "Brooklyn",
+   "street": "EAST 98 STREET",
+   "from": "KINGS HIGHWAY",
+   "to": "CLARKSON AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.919512,
+       40.661845
+      ],
+      [
+       -73.919259,
+       40.66162
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0097316-E",
+   "borough": "Queens",
+   "street": "191 STREET",
+   "from": "NORTHERN BOULEVARD",
+   "to": "42 AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.79027,
+       40.757892
+      ],
+      [
+       -73.790261,
+       40.757828
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028582-N",
+   "borough": "Brooklyn",
+   "street": "BEVERLEY ROAD",
+   "from": "EAST 29 STREET",
+   "to": "EAST 28 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.950873,
+       40.645076
+      ],
+      [
+       -73.95066,
+       40.645089
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.95066,
+       40.645089
+      ],
+      [
+       -73.949939,
+       40.645133
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0277741-W",
+   "borough": "Staten Island",
+   "street": "NEW DORP LANE",
+   "from": "ROMA AVENUE",
+   "to": "CEDAR GROVE AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.098991,
+       40.565078
+      ],
+      [
+       -74.098114,
+       40.564652
+      ]
+     ],
+     "signs": [
+      "NO STANDING(SINGLE ARROW)HANDICAP BUS(SYMBOL)W/4 ROUTES +(15X12 4 ROUTE RIDER-IF NECESSARY) REVISED 3/25/92 & SUPERSEDES SP-298BA"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.098114,
+       40.564652
+      ],
+      [
+       -74.097905,
+       40.564551
+      ]
+     ],
+     "signs": [
+      "NO STANDING(SINGLE ARROW)HANDICAP BUS(SYMBOL)W/4 ROUTES +(15X12 4 ROUTE RIDER-IF NECESSARY) REVISED 3/25/92 & SUPERSEDES SP-298BA",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.097905,
+       40.564551
+      ],
+      [
+       -74.097669,
+       40.564436
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0076786-S",
+   "borough": "Queens",
+   "street": "32 AVENUE",
+   "from": "96 STREET",
+   "to": "95 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.87344,
+       40.758655
+      ],
+      [
+       -73.872545,
+       40.758752
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0057113-W",
+   "borough": "Queens",
+   "street": "150 STREET",
+   "from": "85 AVENUE",
+   "to": "85 ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.809084,
+       40.711156
+      ],
+      [
+       -73.80895,
+       40.710592
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0043118-E",
+   "borough": "Brooklyn",
+   "street": "MARCUS GARVEY BOULEVARD",
+   "from": "MC DONOUGH STREET",
+   "to": "DECATUR STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.937701,
+       40.681623
+      ],
+      [
+       -73.937571,
+       40.680971
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028858-N",
+   "borough": "Brooklyn",
+   "street": "WINTHROP STREET",
+   "from": "KINGSTON AVENUE",
+   "to": "BROOKLYN AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.945102,
+       40.657501
+      ],
+      [
+       -73.942322,
+       40.657677
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.945102,
+       40.657501
+      ],
+      [
+       -73.943291,
+       40.657616
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.943291,
+       40.657616
+      ],
+      [
+       -73.942322,
+       40.657677
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM",
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0290359-S",
+   "borough": "Brooklyn",
+   "street": "BAY PARKWAY",
+   "from": "EAST 5 STREET",
+   "to": "OCEAN PARKWAY",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.971178,
+       40.625562
+      ],
+      [
+       -73.971842,
+       40.624524
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9005942-N",
+   "borough": "Manhattan",
+   "street": "WATER STREET",
+   "from": "GOUVERNEUR STREET",
+   "to": "JACKSON STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.982922,
+       40.711408
+      ],
+      [
+       -73.982821,
+       40.711415
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9009123-N",
+   "borough": "Manhattan",
+   "street": "EAST 20 STREET",
+   "from": "1 AVENUE",
+   "to": "AVENUE C",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.978773,
+       40.734483
+      ],
+      [
+       -73.978434,
+       40.734317
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0251496-N",
+   "borough": "Bronx",
+   "street": "EAST 149 STREET",
+   "from": "GERARD AVENUE",
+   "to": "RIVER AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.930083,
+       40.819314
+      ],
+      [
+       -73.929359,
+       40.819136
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0170971-W",
+   "borough": "Queens",
+   "street": "FARMERS BOULEVARD",
+   "from": "147 AVENUE",
+   "to": "ROCKAWAY BOULEVARD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.771494,
+       40.660702
+      ],
+      [
+       -73.772536,
+       40.660282
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY MIDNIGHT-3AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.772536,
+       40.660282
+      ],
+      [
+       -73.772914,
+       40.66013
+      ]
+     ],
+     "signs": [
+      "BUS (SYMBOL) MTA BUS LAYOVER ONLY NO ENGINE IDLING MAX FINE $2000"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.772914,
+       40.66013
+      ],
+      [
+       -73.773241,
+       40.659998
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.773241,
+       40.659998
+      ],
+      [
+       -73.773582,
+       40.659861
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.773582,
+       40.659861
+      ],
+      [
+       -73.773801,
+       40.659773
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0066947-W",
+   "borough": "Queens",
+   "street": "59 STREET",
+   "from": "GRAND AVENUE",
+   "to": "58 AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.908397,
+       40.721082
+      ],
+      [
+       -73.908383,
+       40.720859
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028007-S",
+   "borough": "Brooklyn",
+   "street": "CHURCH AVENUE",
+   "from": "STRATFORD ROAD",
+   "to": "WESTMINSTER ROAD",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.969271,
+       40.646938
+      ],
+      [
+       -73.968525,
+       40.647229
+      ]
+     ],
+     "signs": [
+      "NO STANDING 7AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0092603-N",
+   "borough": "Queens",
+   "street": "29 AVENUE",
+   "from": "149 STREET",
+   "to": "147 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.81759,
+       40.772397
+      ],
+      [
+       -73.817353,
+       40.772397
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0166666-S",
+   "borough": "Manhattan",
+   "street": "WEST 157 STREET",
+   "from": "BROADWAY",
+   "to": "EDWARD M MORGAN PLACE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.94501,
+       40.834053
+      ],
+      [
+       -73.945401,
+       40.834224
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0105584-S",
+   "borough": "Staten Island",
+   "street": "ARLO ROAD",
+   "from": "STRATFORD AVENUE",
+   "to": "HOWARD AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.090258,
+       40.619361
+      ],
+      [
+       -74.090358,
+       40.619401
+      ]
+     ],
+     "signs": [
+      "NO STANDING W/ SINGLE ARROW ZZZ THRU ZZZ XX:XXYY-XX:XXYY W/ BUS & HANDICAP (SYMBOLS) (TWO ROUTES) (DAYS AND TIMES TO BE SPECIFIED)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.090358,
+       40.619401
+      ],
+      [
+       -74.090456,
+       40.619441
+      ]
+     ],
+     "signs": [
+      "NO STANDING (FOR BUS STOP ONLY)",
+      "NO STANDING W/ SINGLE ARROW ZZZ THRU ZZZ XX:XXYY-XX:XXYY W/ BUS & HANDICAP (SYMBOLS) (TWO ROUTES) (DAYS AND TIMES TO BE SPECIFIED)",
+      "DAY - DAY XYY-XYY (FOR BUS STOP ONLY)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.090456,
+       40.619441
+      ],
+      [
+       -74.091014,
+       40.619666
+      ]
+     ],
+     "signs": [
+      "NO STANDING (FOR BUS STOP ONLY)",
+      "DAY - DAY XYY-XYY (FOR BUS STOP ONLY)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0086825-E",
+   "borough": "Bronx",
+   "street": "SILVER STREET",
+   "from": "EAST TREMONT AVENUE",
+   "to": "WILLIAMSBRIDGE ROAD",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.847433,
+       40.843517
+      ],
+      [
+       -73.846178,
+       40.844446
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0078567-E",
+   "borough": "Bronx",
+   "street": "BATHGATE AVENUE",
+   "from": "EAST 179 STREET",
+   "to": "EAST 178 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.896455,
+       40.848029
+      ],
+      [
+       -73.895703,
+       40.849356
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0059663-N",
+   "borough": "Queens",
+   "street": "147 AVENUE",
+   "from": "GUY R BREWER BOULEVARD",
+   "to": "177 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.76893,
+       40.660696
+      ],
+      [
+       -73.76794,
+       40.660393
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0049047-S",
+   "borough": "Queens",
+   "street": "68 AVENUE",
+   "from": "64 STREET",
+   "to": "64 PLACE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.894469,
+       40.705695
+      ],
+      [
+       -73.893578,
+       40.705916
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0064753-E",
+   "borough": "Queens",
+   "street": "FRANCIS LEWIS BOULEVARD",
+   "from": "115 AVENUE",
+   "to": "MURDOCK AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.748592,
+       40.7016
+      ],
+      [
+       -73.748278,
+       40.700901
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0041922-W",
+   "borough": "Brooklyn",
+   "street": "EAST 45 STREET",
+   "from": "GLENWOOD ROAD",
+   "to": "FARRAGUT ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.933733,
+       40.637154
+      ],
+      [
+       -73.933492,
+       40.63488
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0018460-W",
+   "borough": "Brooklyn",
+   "street": "STILLWELL AVENUE",
+   "from": "SURF AVENUE",
+   "to": "BOARDWALK",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.981323,
+       40.57555
+      ],
+      [
+       -73.981156,
+       40.57479
+      ]
+     ],
+     "signs": [
+      "2 HMP JUNE-AUG 9AM-MIDNIGHT EXCEPT SUNDAY SEPT-MAY 9AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0040385-N",
+   "borough": "Brooklyn",
+   "street": "SEBA AVENUE",
+   "from": "NOEL AVENUE",
+   "to": "MADOC AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.92335,
+       40.587592
+      ],
+      [
+       -73.923253,
+       40.587656
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0083161-S",
+   "borough": "Queens",
+   "street": "24 AVENUE",
+   "from": "GILLMORE STREET",
+   "to": "ERICSSON STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.869588,
+       40.766662
+      ],
+      [
+       -73.869219,
+       40.766701
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0029370-S",
+   "borough": "Brooklyn",
+   "street": "GREENE AVENUE",
+   "from": "CAMBRIDGE PLACE",
+   "to": "GRAND AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.9635,
+       40.686933
+      ],
+      [
+       -73.96336,
+       40.68695
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.96336,
+       40.68695
+      ],
+      [
+       -73.962538,
+       40.687046
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0317069-E",
+   "borough": "Manhattan",
+   "street": "3 AVENUE",
+   "from": "EAST 37 STREET",
+   "to": "EAST 38 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.976329,
+       40.74799
+      ],
+      [
+       -73.976177,
+       40.748199
+      ]
+     ],
+     "signs": [
+      "NO STANDING HARD HAT (SYMBOL) TEMPORARY CONSTRUCTION REGULATION"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0037797-W",
+   "borough": "Manhattan",
+   "street": "LEXINGTON AVENUE",
+   "from": "EAST 97 STREET",
+   "to": "EAST 96 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.950998,
+       40.785895
+      ],
+      [
+       -73.950504,
+       40.786569
+      ]
+     ],
+     "signs": [
+      "3 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 7AM-10AM",
+      "2 HMP MONDAY-FRIDAY 10AM-7PM SATURDAY 9AM-7PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0355173-S",
+   "borough": "Brooklyn",
+   "street": "79 STREET",
+   "from": "4 AVENUE",
+   "to": "5 AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.026168,
+       40.627855
+      ],
+      [
+       -74.023887,
+       40.626482
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0095330-W",
+   "borough": "Bronx",
+   "street": "HUTCHINSON RIVER PARKWAY EAST",
+   "from": "BARTOW AVENUE",
+   "to": "PALMER AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.82154,
+       40.868405
+      ],
+      [
+       -73.821602,
+       40.868441
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0048529-E",
+   "borough": "Queens",
+   "street": "WYCKOFF AVENUE",
+   "from": "STEPHEN STREET",
+   "to": "GEORGE STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.904229,
+       40.695734
+      ],
+      [
+       -73.903973,
+       40.695596
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.903973,
+       40.695596
+      ],
+      [
+       -73.90392,
+       40.695568
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0068968-S",
+   "borough": "Queens",
+   "street": "21 AVENUE",
+   "from": "24 STREET",
+   "to": "CRESCENT STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.91295,
+       40.781049
+      ],
+      [
+       -73.91226,
+       40.780565
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9002204-E",
+   "borough": "Bronx",
+   "street": "FAILE STREET",
+   "from": "EAST 165 STREET",
+   "to": "WESTCHESTER AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.8896,
+       40.825186
+      ],
+      [
+       -73.889657,
+       40.825803
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0026929-N",
+   "borough": "Brooklyn",
+   "street": "FOSTER AVENUE",
+   "from": "CONEY ISLAND AVENUE",
+   "to": "EAST 8 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.967587,
+       40.631966
+      ],
+      [
+       -73.967463,
+       40.632025
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.967463,
+       40.632025
+      ],
+      [
+       -73.967247,
+       40.63213
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9:30AM-11AM",
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.967247,
+       40.63213
+      ],
+      [
+       -73.966813,
+       40.632339
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9:30AM-11AM",
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0064993-W",
+   "borough": "Queens",
+   "street": "FRANCIS LEWIS BOULEVARD",
+   "from": "217 STREET",
+   "to": "218 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.744358,
+       40.692301
+      ],
+      [
+       -73.743988,
+       40.6917
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0048143-E",
+   "borough": "Brooklyn",
+   "street": "BERRIMAN STREET",
+   "from": "PITKIN AVENUE",
+   "to": "GLENMORE AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.880146,
+       40.675532
+      ],
+      [
+       -73.879875,
+       40.674445
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.879875,
+       40.674445
+      ],
+      [
+       -73.879829,
+       40.674263
+      ]
+     ],
+     "signs": [
+      "MOON & STARS (SYMBOLS) NO STANDING MONDAY-FRIDAY MIDNIGHT-7AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0011457-N",
+   "borough": "Staten Island",
+   "street": "NORTH RAILROAD AVENUE",
+   "from": "COLFAX AVENUE",
+   "to": "LINCOLN AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.108544,
+       40.580077
+      ],
+      [
+       -74.109149,
+       40.579639
+      ]
+     ],
+     "signs": [
+      "2 HOUR PARKING 8AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0072997-W",
+   "borough": "Bronx",
+   "street": "CEDAR AVENUE",
+   "from": "LANDING ROAD",
+   "to": "WEST FORDHAM ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.911716,
+       40.861861
+      ],
+      [
+       -73.911635,
+       40.86192
+      ]
+     ],
+     "signs": [
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)",
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.911635,
+       40.86192
+      ],
+      [
+       -73.911176,
+       40.862258
+      ]
+     ],
+     "signs": [
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)",
+      "2 HMP 9AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.911176,
+       40.862258
+      ],
+      [
+       -73.911022,
+       40.862371
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM",
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0072718-S",
+   "borough": "Manhattan",
+   "street": "WEST 202 STREET",
+   "from": "9 AVENUE",
+   "to": "10 AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.919406,
+       40.860491
+      ],
+      [
+       -73.920574,
+       40.860986
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.920574,
+       40.860986
+      ],
+      [
+       -73.920885,
+       40.861117
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0106046-W",
+   "borough": "Manhattan",
+   "street": "MADISON AVENUE",
+   "from": "EAST 23 STREET",
+   "to": "EAST 26 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.988056,
+       40.740902
+      ],
+      [
+       -73.987882,
+       40.741157
+      ]
+     ],
+     "signs": [
+      "2 HMP 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9005023-S",
+   "borough": "Brooklyn",
+   "street": "YORK STREET",
+   "from": "BRIDGE STREET",
+   "to": "GOLD STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.983394,
+       40.701318
+      ],
+      [
+       -73.982855,
+       40.701296
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0329025-W",
+   "borough": "Brooklyn",
+   "street": "11 AVENUE",
+   "from": "WINDSOR PLACE",
+   "to": "16 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.975973,
+       40.657844
+      ],
+      [
+       -73.976221,
+       40.657547
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0056244-W",
+   "borough": "Queens",
+   "street": "132 STREET",
+   "from": "82 AVENUE",
+   "to": "UNION TURNPIKE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.826445,
+       40.715262
+      ],
+      [
+       -73.826198,
+       40.715077
+      ],
+      [
+       -73.825968,
+       40.714882
+      ],
+      [
+       -73.825754,
+       40.714674
+      ],
+      [
+       -73.825559,
+       40.714456
+      ],
+      [
+       -73.825384,
+       40.714229
+      ],
+      [
+       -73.825229,
+       40.713994
+      ],
+      [
+       -73.825094,
+       40.713752
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AUTHORIZED VEHICLES ONLY DEPT OF CITYWIDE ADMINISTRATIVE SERVICES MONDAY-FRIDAY 8AM-6PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0031926-N",
+   "borough": "Manhattan",
+   "street": "CLARKSON STREET",
+   "from": "HUDSON STREET",
+   "to": "7 AVENUE SOUTH",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.005416,
+       40.729383
+      ],
+      [
+       -74.005797,
+       40.729421
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.005797,
+       40.729421
+      ],
+      [
+       -74.00674,
+       40.729516
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO DEPT OF EDUCATION SCHOOL DAYS 7AM-4PM (PUBLIC SCHOOL SIGN)",
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.00674,
+       40.729516
+      ],
+      [
+       -74.006965,
+       40.729539
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0167100-N",
+   "borough": "Brooklyn",
+   "street": "AVENUE V",
+   "from": "FLATBUSH AVENUE",
+   "to": "HENDRICKSON STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.921647,
+       40.607696
+      ],
+      [
+       -73.920891,
+       40.608184
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY 3AM-6AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0283264-E",
+   "borough": "Bronx",
+   "street": "EAST TREMONT AVENUE",
+   "from": "WILLIAMSBRIDGE ROAD",
+   "to": "ST RAYMOND AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.844752,
+       40.842378
+      ],
+      [
+       -73.844436,
+       40.842258
+      ]
+     ],
+     "signs": [
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0117606-W",
+   "borough": "Queens",
+   "street": "DOUGLAS ROAD",
+   "from": "PARK LANE",
+   "to": "RIDGE ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.745661,
+       40.775605
+      ],
+      [
+       -73.745376,
+       40.775436
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0221930-W",
+   "borough": "Bronx",
+   "street": "BRONX PARK EAST",
+   "from": "BURKE AVENUE",
+   "to": "ALLERTON AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.870644,
+       40.868657
+      ],
+      [
+       -73.870648,
+       40.868814
+      ]
+     ],
+     "signs": [
+      "BACK IN 90 DEG PARKING ONLY",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0085980-E",
+   "borough": "Bronx",
+   "street": "LELAND AVENUE",
+   "from": "ARCHER STREET",
+   "to": "GUERLAIN STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.864448,
+       40.837778
+      ],
+      [
+       -73.864798,
+       40.839665
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0314670-E",
+   "borough": "Bronx",
+   "street": "MORRIS AVENUE",
+   "from": "EAST 168 STREET",
+   "to": "EAST 169 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.91364,
+       40.833893
+      ],
+      [
+       -73.913524,
+       40.834089
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0301107-E",
+   "borough": "Staten Island",
+   "street": "CARTERET STREET",
+   "from": "AMBOY ROAD",
+   "to": "CARTERET STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.248872,
+       40.508492
+      ],
+      [
+       -74.248788,
+       40.508457
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0020538-S",
+   "borough": "Brooklyn",
+   "street": "50 STREET",
+   "from": "OLD NEW UTRECHT ROAD",
+   "to": "18 AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.982846,
+       40.628462
+      ],
+      [
+       -73.981599,
+       40.627707
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0329286-S",
+   "borough": "Manhattan",
+   "street": "WEST 119 STREET",
+   "from": "5 AVENUE",
+   "to": "LENOX AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.945078,
+       40.802563
+      ],
+      [
+       -73.945698,
+       40.802824
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0326560-E",
+   "borough": "Bronx",
+   "street": "BRONXWOOD AVENUE",
+   "from": "BURKE AVENUE",
+   "to": "DUNCAN STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.861223,
+       40.872866
+      ],
+      [
+       -73.861222,
+       40.872894
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.861222,
+       40.872894
+      ],
+      [
+       -73.861213,
+       40.873117
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.861213,
+       40.873117
+      ],
+      [
+       -73.861213,
+       40.873121
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0019158-E",
+   "borough": "Brooklyn",
+   "street": "STILLWELL AVENUE",
+   "from": "AVENUE X",
+   "to": "AVENUE W",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.983908,
+       40.590165
+      ],
+      [
+       -73.983794,
+       40.589585
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0091025-S",
+   "borough": "Queens",
+   "street": "AVERY AVENUE",
+   "from": "COLLEGE POINT BOULEVARD",
+   "to": "131 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.833516,
+       40.752348
+      ],
+      [
+       -73.833361,
+       40.752307
+      ],
+      [
+       -73.833349,
+       40.752304
+      ],
+      [
+       -73.833186,
+       40.752278
+      ],
+      [
+       -73.833173,
+       40.752277
+      ],
+      [
+       -73.833005,
+       40.752268
+      ],
+      [
+       -73.832992,
+       40.752268
+      ],
+      [
+       -73.832824,
+       40.752278
+      ],
+      [
+       -73.832811,
+       40.752279
+      ],
+      [
+       -73.832648,
+       40.752306
+      ],
+      [
+       -73.832636,
+       40.752309
+      ],
+      [
+       -73.832482,
+       40.752351
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) FRIDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0068556-S",
+   "borough": "Queens",
+   "street": "29 AVENUE",
+   "from": "14 STREET",
+   "to": "21 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.929423,
+       40.771452
+      ],
+      [
+       -73.929291,
+       40.771392
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.929291,
+       40.771392
+      ],
+      [
+       -73.928429,
+       40.770996
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.928429,
+       40.770996
+      ],
+      [
+       -73.927332,
+       40.770491
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0036298-W",
+   "borough": "Manhattan",
+   "street": "LEXINGTON AVENUE",
+   "from": "EAST 66 STREET",
+   "to": "EAST 65 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.965523,
+       40.766017
+      ],
+      [
+       -73.965067,
+       40.766642
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 7AM-8:30AM",
+      "2 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 8:30AM-4PM",
+      "2 HMP MONDAY-FRIDAY 4PM-10PM SATURDAY 9AM-10PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0057082-E",
+   "borough": "Queens",
+   "street": "SUTPHIN BOULEVARD",
+   "from": "88 AVENUE",
+   "to": "HILLSIDE AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.809619,
+       40.705766
+      ],
+      [
+       -73.809316,
+       40.705122
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.809316,
+       40.705122
+      ],
+      [
+       -73.809197,
+       40.704867
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-4PM EXCEPT SUNDAY",
+      "NO STANDING 6AM-9AM 4PM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY THURSDAY SATURDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0156056-N",
+   "borough": "Queens",
+   "street": "JAMAICA AVENUE",
+   "from": "219 STREET",
+   "to": "218 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.736471,
+       40.718136
+      ],
+      [
+       -73.736186,
+       40.718257
+      ]
+     ],
+     "signs": [
+      "2 HMP 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0302446-S",
+   "borough": "Manhattan",
+   "street": "WEST 163 STREET",
+   "from": "BROADWAY",
+   "to": "FORT WASHINGTON AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.942268,
+       40.837807
+      ],
+      [
+       -73.943035,
+       40.838131
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0166490-S",
+   "borough": "Manhattan",
+   "street": "WEST 121 STREET",
+   "from": "LENOX AVENUE",
+   "to": "ADAM C POWELL BOULEVARD",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.94745,
+       40.805207
+      ],
+      [
+       -73.950144,
+       40.806343
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0045355-S",
+   "borough": "Brooklyn",
+   "street": "WEIRFIELD STREET",
+   "from": "WILSON AVENUE",
+   "to": "KNICKERBOCKER AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.910258,
+       40.691907
+      ],
+      [
+       -73.908812,
+       40.693381
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9003724-N",
+   "borough": "Bronx",
+   "street": "MACE AVENUE",
+   "from": "RADCLIFF AVENUE",
+   "to": "BRONXWOOD AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.861643,
+       40.863166
+      ],
+      [
+       -73.861329,
+       40.863161
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0166337-S",
+   "borough": "Manhattan",
+   "street": "LA SALLE STREET",
+   "from": "CLAREMONT AVENUE",
+   "to": "BROADWAY",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.959826,
+       40.813775
+      ],
+      [
+       -73.960478,
+       40.814039
+      ]
+     ],
+     "signs": [
+      "OPEN STREETS (INFORMATION SIGN)",
+      "NO STANDING MAY-OCTOBER THURSDAY 3:30PM-9PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.960478,
+       40.814039
+      ],
+      [
+       -73.960535,
+       40.814062
+      ]
+     ],
+     "signs": [
+      "CARSHARE SIGN (INFORMATION) - (BLUE LETTERING)",
+      "CARSHARE SIGN (INFORMATION) - (WHITE LETTERING/SYMBOLS)",
+      "NO STANDING MAY-OCTOBER THURSDAY 3:30PM-9PM",
+      "OPEN STREETS (INFORMATION SIGN)",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.960535,
+       40.814062
+      ],
+      [
+       -73.960724,
+       40.814138
+      ]
+     ],
+     "signs": [
+      "CARSHARE SIGN (INFORMATION) - (BLUE LETTERING)",
+      "CARSHARE SIGN (INFORMATION) - (WHITE LETTERING/SYMBOLS)",
+      "CAR (SYMBOL) CARSHARE PARKING ONLY OTHERS NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0131458-W",
+   "borough": "Queens",
+   "street": "141 STREET",
+   "from": "71 ROAD",
+   "to": "72 AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.824249,
+       40.726377
+      ],
+      [
+       -73.82407,
+       40.726027
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0047566-E",
+   "borough": "Brooklyn",
+   "street": "VERMONT STREET",
+   "from": "PITKIN AVENUE",
+   "to": "GLENMORE AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.894248,
+       40.673448
+      ],
+      [
+       -73.893902,
+       40.672185
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0324306-N",
+   "borough": "Manhattan",
+   "street": "WEST 140 STREET",
+   "from": "RIVERSIDE DRIVE",
+   "to": "BROADWAY",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.953698,
+       40.8237
+      ],
+      [
+       -73.954803,
+       40.824162
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0078915-E",
+   "borough": "Bronx",
+   "street": "BOONE AVENUE",
+   "from": "EAST 172 STREET",
+   "to": "JENNINGS STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.886327,
+       40.830884
+      ],
+      [
+       -73.886203,
+       40.831092
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9AM-10:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.886203,
+       40.831092
+      ],
+      [
+       -73.885864,
+       40.831659
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0026535-W",
+   "borough": "Brooklyn",
+   "street": "MCDONALD AVENUE",
+   "from": "AVENUE J",
+   "to": "BAY PARKWAY",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.975908,
+       40.623582
+      ],
+      [
+       -73.975403,
+       40.620902
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 7:30AM-8AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0099995-W",
+   "borough": "Queens",
+   "street": "FRANCIS LEWIS BOULEVARD",
+   "from": "89 AVENUE",
+   "to": "90 AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.758374,
+       40.719562
+      ],
+      [
+       -73.758204,
+       40.719332
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.758204,
+       40.719332
+      ],
+      [
+       -73.758053,
+       40.719129
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.758053,
+       40.719129
+      ],
+      [
+       -73.757304,
+       40.718118
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0050607-W",
+   "borough": "Brooklyn",
+   "street": "FOUNTAIN AVENUE",
+   "from": "COZINE AVENUE",
+   "to": "FLATLANDS AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.868152,
+       40.661536
+      ],
+      [
+       -73.868043,
+       40.661394
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.868043,
+       40.661394
+      ],
+      [
+       -73.867652,
+       40.660887
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME",
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY MIDNIGHT-3AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.867652,
+       40.660887
+      ],
+      [
+       -73.867282,
+       40.660407
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0027246-W",
+   "borough": "Brooklyn",
+   "street": "EAST 17 STREET",
+   "from": "QUENTIN ROAD",
+   "to": "KINGS HIGHWAY",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.956559,
+       40.609533
+      ],
+      [
+       -73.956452,
+       40.608971
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY WEDNESDAY FRIDAY 8AM-8:30AM",
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.956452,
+       40.608971
+      ],
+      [
+       -73.956355,
+       40.60846
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY WEDNESDAY FRIDAY 8AM-8:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0049455-N",
+   "borough": "Queens",
+   "street": "JUNIPER VALLEY ROAD",
+   "from": "77 STREET",
+   "to": "75 PLACE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.879092,
+       40.715578
+      ],
+      [
+       -73.878728,
+       40.715589
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0162222-S",
+   "borough": "Brooklyn",
+   "street": "3 STREET",
+   "from": "3 AVENUE",
+   "to": "4 AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.988033,
+       40.675042
+      ],
+      [
+       -73.985786,
+       40.673968
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0047820-S",
+   "borough": "Brooklyn",
+   "street": "SUTTER AVENUE",
+   "from": "SCHENCK AVENUE",
+   "to": "BARBEY STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.887766,
+       40.670429
+      ],
+      [
+       -73.887056,
+       40.670534
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0021894-W",
+   "borough": "Brooklyn",
+   "street": "HICKS STREET",
+   "from": "LUQUER STREET",
+   "to": "NELSON STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.003885,
+       40.67866
+      ],
+      [
+       -74.004196,
+       40.678011
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0031243-W",
+   "borough": "Brooklyn",
+   "street": "LORIMER STREET",
+   "from": "MESEROLE STREET",
+   "to": "MONTROSE AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.94826,
+       40.706847
+      ],
+      [
+       -73.948283,
+       40.707006
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.948283,
+       40.707006
+      ],
+      [
+       -73.94833,
+       40.70733
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.94833,
+       40.70733
+      ],
+      [
+       -73.948368,
+       40.707591
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0082155-N",
+   "borough": "Queens",
+   "street": "62 AVENUE",
+   "from": "YELLOWSTONE BOULEVARD",
+   "to": "102 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.856171,
+       40.735686
+      ],
+      [
+       -73.85393,
+       40.736354
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0168892-E",
+   "borough": "Brooklyn",
+   "street": "CRESCENT STREET",
+   "from": "LORING AVENUE",
+   "to": "LINDEN BOULEVARD",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.868182,
+       40.668513
+      ],
+      [
+       -73.867792,
+       40.66701
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0314102-N",
+   "borough": "Manhattan",
+   "street": "WEST 112 STREET",
+   "from": "BROADWAY",
+   "to": "AMSTERDAM AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.964578,
+       40.805001
+      ],
+      [
+       -73.964723,
+       40.805061
+      ]
+     ],
+     "signs": [
+      "NO STANDING 7AM-7PM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.964723,
+       40.805061
+      ],
+      [
+       -73.964805,
+       40.805096
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0151301-S",
+   "borough": "Brooklyn",
+   "street": "ATLANTIC AVENUE",
+   "from": "SHEPHARD AVENUE",
+   "to": "BERRIMAN STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.881519,
+       40.678863
+      ],
+      [
+       -73.881056,
+       40.678996
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0308212-S",
+   "borough": "Queens",
+   "street": "NORTHERN BOULEVARD",
+   "from": "126 STREET",
+   "to": "126 PLACE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.845175,
+       40.760819
+      ],
+      [
+       -73.8445,
+       40.761253
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0079628-S",
+   "borough": "Bronx",
+   "street": "WEST 184 STREET",
+   "from": "AQUEDUCT AVENUE",
+   "to": "GRAND AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.904388,
+       40.861181
+      ],
+      [
+       -73.904985,
+       40.861374
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0035623-S",
+   "borough": "Brooklyn",
+   "street": "HERBERT STREET",
+   "from": "HUMBOLDT STREET",
+   "to": "NORTH HENRY STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.943866,
+       40.71957
+      ],
+      [
+       -73.942646,
+       40.720244
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0262410-N",
+   "borough": "Brooklyn",
+   "street": "FULTON STREET",
+   "from": "BROADWAY",
+   "to": "VAN SINDEREN AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.901183,
+       40.67723
+      ],
+      [
+       -73.900681,
+       40.677158
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0083253-S",
+   "borough": "Queens",
+   "street": "39 AVENUE",
+   "from": "103 STREET",
+   "to": "99 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.863958,
+       40.750372
+      ],
+      [
+       -73.863896,
+       40.75039
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.863896,
+       40.75039
+      ],
+      [
+       -73.863455,
+       40.750521
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM",
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.863455,
+       40.750521
+      ],
+      [
+       -73.863078,
+       40.750634
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM",
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)",
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0077027-S",
+   "borough": "Queens",
+   "street": "21 AVENUE",
+   "from": "76 STREET",
+   "to": "77 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.893144,
+       40.770428
+      ],
+      [
+       -73.892816,
+       40.770463
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY SATURDAY 8:30AM-9AM",
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0025207-E",
+   "borough": "Brooklyn",
+   "street": "VAN SICKLEN STREET",
+   "from": "KINGS HIGHWAY",
+   "to": "AVENUE S",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.974174,
+       40.602611
+      ],
+      [
+       -73.974314,
+       40.601592
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0037277-E",
+   "borough": "Manhattan",
+   "street": "WEST END AVENUE",
+   "from": "WEST 97 STREET",
+   "to": "WEST 98 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.972622,
+       40.795889
+      ],
+      [
+       -73.972532,
+       40.796012
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.972532,
+       40.796012
+      ],
+      [
+       -73.972162,
+       40.796521
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0110902-N",
+   "borough": "Manhattan",
+   "street": "GRAND STREET",
+   "from": "ABRAHAM KAZAN STREET",
+   "to": "BIALYSTOKER PLACE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.983299,
+       40.715012
+      ],
+      [
+       -73.982961,
+       40.714915
+      ]
+     ],
+     "signs": [
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0173122-N",
+   "borough": "Manhattan",
+   "street": "WEST 138 STREET",
+   "from": "FIFTH AVENUE",
+   "to": "LENOX AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.939345,
+       40.816031
+      ],
+      [
+       -73.939434,
+       40.816064
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME",
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9005895-W",
+   "borough": "Manhattan",
+   "street": "JACKSON STREET",
+   "from": "MADISON STREET",
+   "to": "WATER STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.980904,
+       40.713315
+      ],
+      [
+       -73.980895,
+       40.713233
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0128245-E",
+   "borough": "Brooklyn",
+   "street": "SCHENECTADY AVENUE",
+   "from": "AVENUE H",
+   "to": "GLENWOOD ROAD",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.931365,
+       40.634188
+      ],
+      [
+       -73.931277,
+       40.633386
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0078503-N",
+   "borough": "Bronx",
+   "street": "EAST 173 STREET",
+   "from": "FULTON AVENUE",
+   "to": "THIRD AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.899153,
+       40.841007
+      ],
+      [
+       -73.898249,
+       40.840718
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO DEPT OF EDUCATION SCHOOL DAYS 7AM-4PM (PUBLIC SCHOOL SIGN)",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0091527-S",
+   "borough": "Queens",
+   "street": "BARCLAY AVENUE",
+   "from": "147 STREET",
+   "to": "149 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.817664,
+       40.760588
+      ],
+      [
+       -73.815467,
+       40.761182
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0313134-N",
+   "borough": "Manhattan",
+   "street": "WEST 72 STREET",
+   "from": "COLUMBUS AVENUE",
+   "to": "AMSTERDAM AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.978747,
+       40.777485
+      ],
+      [
+       -73.97952,
+       40.777811
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0035038-S",
+   "borough": "Brooklyn",
+   "street": "EAGLE STREET",
+   "from": "FRANKLIN STREET",
+   "to": "MANHATTAN AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.958401,
+       40.734803
+      ],
+      [
+       -73.955067,
+       40.735119
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0146062-W",
+   "borough": "Manhattan",
+   "street": "AVENUE C",
+   "from": "EAST 16 STREET",
+   "to": "EAST 14 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.975703,
+       40.728562
+      ],
+      [
+       -73.975601,
+       40.728702
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.975601,
+       40.728702
+      ],
+      [
+       -73.975585,
+       40.728723
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.975585,
+       40.728723
+      ],
+      [
+       -73.975516,
+       40.728818
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.975516,
+       40.728818
+      ],
+      [
+       -73.975509,
+       40.728828
+      ]
+     ],
+     "signs": [
+      "NO PARKING 7AM-6PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0080458-N",
+   "borough": "Bronx",
+   "street": "EAST MOSHOLU PARKWAY SOUTH",
+   "from": "BAINBRIDGE AVENUE",
+   "to": "MARION AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.882168,
+       40.871236
+      ],
+      [
+       -73.881924,
+       40.870396
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0088915-W",
+   "borough": "Bronx",
+   "street": "CARPENTER AVENUE",
+   "from": "EAST 226 STREET",
+   "to": "EAST 224 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.863785,
+       40.888035
+      ],
+      [
+       -73.863705,
+       40.888178
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.863705,
+       40.888178
+      ],
+      [
+       -73.863393,
+       40.888738
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0313307-S",
+   "borough": "Manhattan",
+   "street": "WEST 88 STREET",
+   "from": "RIVERSIDE DRIVE",
+   "to": "WEST END AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.97693,
+       40.79015
+      ],
+      [
+       -73.979176,
+       40.791105
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0018691-E",
+   "borough": "Brooklyn",
+   "street": "BAY PARKWAY",
+   "from": "DEAD END",
+   "to": "SHORE PARKWAY",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.000187,
+       40.595645
+      ],
+      [
+       -74.000374,
+       40.59547
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.000374,
+       40.59547
+      ],
+      [
+       -74.001213,
+       40.594685
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME",
+      "BACK IN 90 DEG PARKING ONLY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.001213,
+       40.594685
+      ],
+      [
+       -74.001695,
+       40.594234
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME",
+      "NO STOPPING ANYTIME",
+      "BACK IN 90 DEG PARKING ONLY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.001695,
+       40.594234
+      ],
+      [
+       -74.001753,
+       40.59418
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME",
+      "NO PARKING (SANITATION BROOM SYMBOL) 6:30AM-7:30AM EXCEPT SUNDAY",
+      "NO STOPPING ANYTIME",
+      "4 HMP 8AM-8PM EXCEPT SUNDAY &"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0265495-N",
+   "borough": "Queens",
+   "street": "69 AVENUE",
+   "from": "199 STREET",
+   "to": "198 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.775277,
+       40.737747
+      ],
+      [
+       -73.775099,
+       40.737795
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0032539-S",
+   "borough": "Manhattan",
+   "street": "JERSEY STREET",
+   "from": "MULBERRY STREET",
+   "to": "LAFAYETTE STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.995901,
+       40.724386
+      ],
+      [
+       -73.99537,
+       40.724054
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0048625-W",
+   "borough": "Queens",
+   "street": "FOREST AVENUE",
+   "from": "GREENE AVENUE",
+   "to": "BLEECKER STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.905651,
+       40.711827
+      ],
+      [
+       -73.905245,
+       40.710937
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9004873-S",
+   "borough": "Manhattan",
+   "street": "EAST 97 STREET",
+   "from": "3 AVENUE",
+   "to": "2 AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.94887,
+       40.785821
+      ],
+      [
+       -73.948462,
+       40.78565
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.948462,
+       40.78565
+      ],
+      [
+       -73.948429,
+       40.785636
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0050677-E",
+   "borough": "Brooklyn",
+   "street": "HEMLOCK STREET",
+   "from": "CONDUIT BOULEVARD",
+   "to": "PITKIN AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.869097,
+       40.67581
+      ],
+      [
+       -73.868782,
+       40.674541
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9009322-E",
+   "borough": "Queens",
+   "street": "BEDELL STREET",
+   "from": "FARMERS BOULEVARD",
+   "to": "BAISLEY BOULEVARD",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.773079,
+       40.679566
+      ],
+      [
+       -73.77172,
+       40.678721
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0083548-N",
+   "borough": "Queens",
+   "street": "34 AVENUE",
+   "from": "111 STREET",
+   "to": "110 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.858814,
+       40.756532
+      ],
+      [
+       -73.857943,
+       40.756724
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0122163-S",
+   "borough": "Bronx",
+   "street": "WEST 254 STREET",
+   "from": "INDEPENDENCE AVENUE",
+   "to": "ARLINGTON AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.907855,
+       40.902221
+      ],
+      [
+       -73.909392,
+       40.902746
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9009858-E",
+   "borough": "Bronx",
+   "street": "SOUTHERN BOULEVARD",
+   "from": "WESTCHESTER AVENUE",
+   "to": "EAST 167 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.891804,
+       40.824656
+      ],
+      [
+       -73.891801,
+       40.825007
+      ]
+     ],
+     "signs": [
+      "CROSS (SYMBOL) DOCTOR LICENSE PLATES ONLY MONDAY-FRIDAY 8AM-6PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0042305-E",
+   "borough": "Brooklyn",
+   "street": "EAST 58 STREET",
+   "from": "DITMAS AVENUE",
+   "to": "CLARENDON ROAD",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.921855,
+       40.644914
+      ],
+      [
+       -73.921779,
+       40.644243
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY FRIDAY MIDNIGHT-3AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.921779,
+       40.644243
+      ],
+      [
+       -73.921758,
+       40.644064
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY FRIDAY MIDNIGHT-3AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.921758,
+       40.644064
+      ],
+      [
+       -73.92168,
+       40.643386
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY FRIDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0130510-E",
+   "borough": "Queens",
+   "street": "77 STREET",
+   "from": "32 AVENUE",
+   "to": "31 AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.890637,
+       40.758749
+      ],
+      [
+       -73.890571,
+       40.758394
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0001837-N",
+   "borough": "Staten Island",
+   "street": "AMBOY ROAD",
+   "from": "PARKWOOD AVENUE",
+   "to": "SCUDDER AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.203697,
+       40.525826
+      ],
+      [
+       -74.204455,
+       40.525727
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.204455,
+       40.525727
+      ],
+      [
+       -74.205269,
+       40.525619
+      ]
+     ],
+     "signs": [
+      "DAY - DAY XYY-XYY (FOR BUS STOP ONLY)",
+      "NO STANDING (FOR BUS STOP ONLY)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0047814-S",
+   "borough": "Brooklyn",
+   "street": "DUMONT AVENUE",
+   "from": "JEROME STREET",
+   "to": "BARBEY STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.886171,
+       40.667475
+      ],
+      [
+       -73.885285,
+       40.667607
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0075966-S",
+   "borough": "Queens",
+   "street": "NORTHERN BOULEVARD",
+   "from": "73 STREET",
+   "to": "74 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.893625,
+       40.754595
+      ],
+      [
+       -73.893379,
+       40.754621
+      ]
+     ],
+     "signs": [
+      "TRUCK (SYMBOL) TRUCK LOADING ONLY 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY-FRIDAY 7:30AM-8AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.893379,
+       40.754621
+      ],
+      [
+       -73.892996,
+       40.754661
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY-FRIDAY 7:30AM-8AM",
+      "2 HMP 8AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0025782-W",
+   "borough": "Brooklyn",
+   "street": "EAST 12 STREET",
+   "from": "AVENUE X",
+   "to": "AVENUE Y",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.958915,
+       40.591059
+      ],
+      [
+       -73.958785,
+       40.590378
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0294120-S",
+   "borough": "Manhattan",
+   "street": "WEST 129 STREET",
+   "from": "LENOX AVENUE",
+   "to": "ADAM C POWELL BOULEVARD",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.944357,
+       40.810578
+      ],
+      [
+       -73.944472,
+       40.810626
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.944472,
+       40.810626
+      ],
+      [
+       -73.945898,
+       40.811223
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM",
+      "NO PARKING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.945898,
+       40.811223
+      ],
+      [
+       -73.946413,
+       40.811439
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0029056-E",
+   "borough": "Brooklyn",
+   "street": "FLATBUSH AVENUE",
+   "from": "ST MARKS AVENUE",
+   "to": "6 AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.974596,
+       40.680306
+      ],
+      [
+       -73.974544,
+       40.680233
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.974544,
+       40.680233
+      ],
+      [
+       -73.97453,
+       40.680213
+      ]
+     ],
+     "signs": [
+      "NO STANDING 7AM-8AM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.97453,
+       40.680213
+      ],
+      [
+       -73.974332,
+       40.679937
+      ]
+     ],
+     "signs": [
+      "2 HMP MONDAY-FRIDAY 7PM-10PM SATURDAY 8AM-10PM",
+      "1 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 8AM-7PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.974332,
+       40.679937
+      ],
+      [
+       -73.974216,
+       40.679774
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028212-S",
+   "borough": "Brooklyn",
+   "street": "BEVERLEY ROAD",
+   "from": "EAST 17 STREET",
+   "to": "EAST 18 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.963114,
+       40.644455
+      ],
+      [
+       -73.962151,
+       40.64456
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0047534-W",
+   "borough": "Brooklyn",
+   "street": "PENNSYLVANIA AVENUE",
+   "from": "BLAKE AVENUE",
+   "to": "DUMONT AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.894937,
+       40.667818
+      ],
+      [
+       -73.894871,
+       40.667558
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.894871,
+       40.667558
+      ],
+      [
+       -73.894833,
+       40.667409
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM",
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.894833,
+       40.667409
+      ],
+      [
+       -73.894545,
+       40.666281
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM",
+      "NO STANDING SCHOOL DAYS 7AM-4PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0079671-N",
+   "borough": "Bronx",
+   "street": "WEST 229 STREET",
+   "from": "HEATH AVENUE",
+   "to": "BAILEY AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.903683,
+       40.874333
+      ],
+      [
+       -73.904686,
+       40.874657
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0042109-N",
+   "borough": "Brooklyn",
+   "street": "CLARKSON AVENUE",
+   "from": "EAST 53 STREET",
+   "to": "EAST 52 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.928969,
+       40.656792
+      ],
+      [
+       -73.928,
+       40.656851
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0042974-S",
+   "borough": "Brooklyn",
+   "street": "CARROLL STREET",
+   "from": "KINGSTON AVENUE",
+   "to": "ALBANY AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.942449,
+       40.666681
+      ],
+      [
+       -73.939681,
+       40.666532
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY NOON-1:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0106278-E",
+   "borough": "Brooklyn",
+   "street": "OXFORD STREET",
+   "from": "ORIENTAL BOULEVARD",
+   "to": "SHORE BOULEVARD",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.937994,
+       40.58086
+      ],
+      [
+       -73.937983,
+       40.58062
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-2PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.937983,
+       40.58062
+      ],
+      [
+       -73.937901,
+       40.578841
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-2PM",
+      "NO PARKING MAY 15-SEP 15 SATURDAY SUNDAY & HOLIDAYS"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.937901,
+       40.578841
+      ],
+      [
+       -73.93789,
+       40.57859
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0175690-S",
+   "borough": "Bronx",
+   "street": "SPOFFORD AVENUE",
+   "from": "COSTER STREET",
+   "to": "FAILE STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.88739,
+       40.814324
+      ],
+      [
+       -73.886562,
+       40.814449
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO DEPT OF EDUCATION SCHOOL DAYS 7AM-4PM (PUBLIC SCHOOL SIGN)",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0070456-E",
+   "borough": "Bronx",
+   "street": "WASHINGTON AVENUE",
+   "from": "EAST 163 STREET",
+   "to": "ELTON AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.910776,
+       40.824177
+      ],
+      [
+       -73.910529,
+       40.824615
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0032430-N",
+   "borough": "Manhattan",
+   "street": "CHRISTOPHER STREET",
+   "from": "AVENUE OF THE AMERICAS",
+   "to": "GREENWICH AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.999192,
+       40.734166
+      ],
+      [
+       -73.999645,
+       40.734109
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0032683-N",
+   "borough": "Manhattan",
+   "street": "BROOME STREET",
+   "from": "FORSYTH STREET",
+   "to": "ELDRIDGE STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.991727,
+       40.718622
+      ],
+      [
+       -73.991884,
+       40.71867
+      ]
+     ],
+     "signs": [
+      "2 HOUR PARKING SATURDAY 9AM-7PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.991884,
+       40.71867
+      ],
+      [
+       -73.992216,
+       40.718771
+      ]
+     ],
+     "signs": [
+      "2 HOUR PARKING SATURDAY 9AM-7PM",
+      "NO PARKING MONDAY-FRIDAY 7AM-7PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) W/ (MOON/STARS SYMBOLS) MONDAY WEDNESDAY FRIDAY 3AM-6AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.992216,
+       40.718771
+      ],
+      [
+       -73.992601,
+       40.718889
+      ]
+     ],
+     "signs": [
+      "Description Not Available",
+      "NO PARKING (SANITATION BROOM SYMBOL) W/ (MOON/STARS SYMBOLS) MONDAY WEDNESDAY FRIDAY 3AM-6AM",
+      "NO PARKING MONDAY-FRIDAY 7AM-7PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9004140-E",
+   "borough": "Brooklyn",
+   "street": "WEST 31 STREET",
+   "from": "SURF AVENUE",
+   "to": "MERMAID AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.997365,
+       40.574796
+      ],
+      [
+       -73.997347,
+       40.574697
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.997347,
+       40.574697
+      ],
+      [
+       -73.997312,
+       40.574509
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0018381-E",
+   "borough": "Brooklyn",
+   "street": "WEST 25 STREET",
+   "from": "NEPTUNE AVENUE",
+   "to": "MERMAID AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.992572,
+       40.578115
+      ],
+      [
+       -73.992143,
+       40.575814
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0115507-S",
+   "borough": "Queens",
+   "street": "MENAHAN STREET",
+   "from": "60 PLACE",
+   "to": "FRESH POND ROAD",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.902824,
+       40.710466
+      ],
+      [
+       -73.902674,
+       40.710409
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0037317-N",
+   "borough": "Manhattan",
+   "street": "WEST 87 STREET",
+   "from": "COLUMBUS AVENUE",
+   "to": "AMSTERDAM AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.971654,
+       40.787199
+      ],
+      [
+       -73.974497,
+       40.788395
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0027048-S",
+   "borough": "Brooklyn",
+   "street": "AVENUE H",
+   "from": "EAST 14 STREET",
+   "to": "EAST 15 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.963208,
+       40.629784
+      ],
+      [
+       -73.962313,
+       40.629912
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0032834-N",
+   "borough": "Manhattan",
+   "street": "BROOME STREET",
+   "from": "ORCHARD STREET",
+   "to": "LUDLOW STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.989453,
+       40.717931
+      ],
+      [
+       -73.990213,
+       40.718162
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) W/ (MOON/STARS SYMBOLS) MONDAY WEDNESDAY FRIDAY 3AM-6AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0058056-N",
+   "borough": "Queens",
+   "street": "EDGEMERE AVENUE",
+   "from": "SEAGIRT BOULEVARD",
+   "to": "B 35 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.766418,
+       40.595528
+      ],
+      [
+       -73.766597,
+       40.595508
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.766597,
+       40.595508
+      ],
+      [
+       -73.767526,
+       40.595405
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0029561-N",
+   "borough": "Brooklyn",
+   "street": "JEFFERSON AVENUE",
+   "from": "FRANKLIN AVENUE",
+   "to": "BEDFORD AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.955975,
+       40.682643
+      ],
+      [
+       -73.953818,
+       40.682891
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0024326-E",
+   "borough": "Brooklyn",
+   "street": "JAY STREET",
+   "from": "PLYMOUTH STREET",
+   "to": "JOHN STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.986512,
+       40.704411
+      ],
+      [
+       -73.986551,
+       40.703755
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9003839-N",
+   "borough": "Brooklyn",
+   "street": "COVERT STREET",
+   "from": "EVERGREEN AVENUE",
+   "to": "BUSHWICK AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.911631,
+       40.687051
+      ],
+      [
+       -73.911367,
+       40.68732
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0060908-S",
+   "borough": "Queens",
+   "street": "HILLSIDE AVENUE",
+   "from": "184 STREET",
+   "to": "184 PLACE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.777262,
+       40.714119
+      ],
+      [
+       -73.777079,
+       40.714172
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8:30AM EXCEPT SUNDAY",
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0077702-E",
+   "borough": "Bronx",
+   "street": "BRYANT AVENUE",
+   "from": "HUNTS POINT AVENUE",
+   "to": "SPOFFORD AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.885348,
+       40.814116
+      ],
+      [
+       -73.88547,
+       40.814506
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY FRIDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0029015-N",
+   "borough": "Brooklyn",
+   "street": "MONTGOMERY PLACE",
+   "from": "PROSPECT PARK WEST",
+   "to": "EIGHTH AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.974159,
+       40.671818
+      ],
+      [
+       -73.971787,
+       40.670664
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0083231-S",
+   "borough": "Queens",
+   "street": "41 AVENUE",
+   "from": "99 STREET",
+   "to": "102 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.86472,
+       40.748098
+      ],
+      [
+       -73.863525,
+       40.748452
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0078551-S",
+   "borough": "Bronx",
+   "street": "EAST TREMONT AVENUE",
+   "from": "THIRD AVENUE",
+   "to": "ARTHUR AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.896197,
+       40.846591
+      ],
+      [
+       -73.895378,
+       40.846451
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0032453-W",
+   "borough": "Manhattan",
+   "street": "6 AVENUE",
+   "from": "WEST 13 STREET",
+   "to": "WEST 14 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.997331,
+       40.736864
+      ],
+      [
+       -73.997292,
+       40.736918
+      ]
+     ],
+     "signs": [
+      "1 HMP COMMERCIAL VEHICLES ONLY 7AM-7PM EXCEPT SUNDAY",
+      "2 HMP 7PM-MIDNIGHT EXEPT SUNDAY",
+      "NO STOPPING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.997292,
+       40.736918
+      ],
+      [
+       -73.996941,
+       40.737403
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0321387-W",
+   "borough": "Manhattan",
+   "street": "1 AVENUE",
+   "from": "EAST 20 STREET",
+   "to": "EAST 21 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.979836,
+       40.734982
+      ],
+      [
+       -73.979689,
+       40.735177
+      ]
+     ],
+     "signs": [
+      "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 7AM-4PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.979689,
+       40.735177
+      ],
+      [
+       -73.979621,
+       40.735266
+      ]
+     ],
+     "signs": [
+      "2 HMP MONDAY-FRIDAY 4PM-7PM SATURDAY 9AM-7PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0190269-W",
+   "borough": "Brooklyn",
+   "street": "3 AVENUE",
+   "from": "60 STREET",
+   "to": "61 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.020638,
+       40.64168
+      ],
+      [
+       -74.020848,
+       40.641469
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0121239-W",
+   "borough": "Queens",
+   "street": "CLEARVIEW EXPRESSWAY",
+   "from": "46 AVENUE",
+   "to": "46 ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.776952,
+       40.755456
+      ],
+      [
+       -73.776922,
+       40.75535
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0061824-N",
+   "borough": "Queens",
+   "street": "MOTT AVENUE",
+   "from": "BEACH 18 STREET",
+   "to": "SMITH PLACE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.751013,
+       40.60332
+      ],
+      [
+       -73.751158,
+       40.603389
+      ]
+     ],
+     "signs": [
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.751158,
+       40.603389
+      ],
+      [
+       -73.751337,
+       40.603473
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0036565-E",
+   "borough": "Manhattan",
+   "street": "2 AVENUE",
+   "from": "EAST 71 STREET",
+   "to": "EAST 70 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.959225,
+       40.767454
+      ],
+      [
+       -73.958988,
+       40.767778
+      ]
+     ],
+     "signs": [
+      "NO STOPPING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.958988,
+       40.767778
+      ],
+      [
+       -73.958845,
+       40.767974
+      ]
+     ],
+     "signs": [
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0027280-N",
+   "borough": "Brooklyn",
+   "street": "BAY AVENUE",
+   "from": "OCEAN AVENUE",
+   "to": "EAST 19 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.956103,
+       40.617925
+      ],
+      [
+       -73.954813,
+       40.616999
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.954813,
+       40.616999
+      ],
+      [
+       -73.954692,
+       40.616911
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0060621-S",
+   "borough": "Queens",
+   "street": "LINDEN BOULEVARD",
+   "from": "166 STREET",
+   "to": "167 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.783227,
+       40.68994
+      ],
+      [
+       -73.782388,
+       40.69029
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9002272-E",
+   "borough": "Brooklyn",
+   "street": "POWELL STREET",
+   "from": "LIVONIA AVENUE",
+   "to": "DUMONT AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.902581,
+       40.664608
+      ],
+      [
+       -73.902574,
+       40.664585
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9AM-10:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.902574,
+       40.664585
+      ],
+      [
+       -73.902553,
+       40.664508
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0023061-W",
+   "borough": "Manhattan",
+   "street": "TRINITY PLACE",
+   "from": "EDGAR STREET",
+   "to": "RECTOR STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.013441,
+       40.707172
+      ],
+      [
+       -74.013279,
+       40.707417
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME W/SINGLE ARROW HARD HAT (SYMBOL) TEMPORARY CONSTRUCTION REGULATION (FUTURE PHONE)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.013279,
+       40.707417
+      ],
+      [
+       -74.013229,
+       40.707493
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME W/SINGLE ARROW HARD HAT (SYMBOL) TEMPORARY CONSTRUCTION REGULATION (FUTURE PHONE)",
+      "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 7AM-3PM",
+      "BUS (SYMBOL) MTA BUS LAYOVER ONLY MONDAY-FRIDAY 3PM-7PM NO ENGINE IDLING MAX FINE $2000"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.013229,
+       40.707493
+      ],
+      [
+       -74.013031,
+       40.707793
+      ]
+     ],
+     "signs": [
+      "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 7AM-3PM",
+      "BUS (SYMBOL) MTA BUS LAYOVER ONLY MONDAY-FRIDAY 3PM-7PM NO ENGINE IDLING MAX FINE $2000",
+      "TRUCK (SYMBOL) TRUCKS LOADING ONLY MONDAY-FRIDAY 7AM-3PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.013031,
+       40.707793
+      ],
+      [
+       -74.013029,
+       40.707796
+      ]
+     ],
+     "signs": [
+      "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 7AM-3PM",
+      "NO STOPPING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0023406-N",
+   "borough": "Manhattan",
+   "street": "DUANE STREET",
+   "from": "TRIMBLE PLACE",
+   "to": "BROADWAY",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.005535,
+       40.71534
+      ],
+      [
+       -74.00573,
+       40.715428
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO FIRE DEPARTMENT"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.00573,
+       40.715428
+      ],
+      [
+       -74.006384,
+       40.715726
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO FIRE DEPARTMENT",
+      "NO STANDING FIRE ZONE"
+     ]
+    },
+    {
+     "line": [
+      [
+       -74.006384,
+       40.715726
+      ],
+      [
+       -74.006557,
+       40.715804
+      ]
+     ],
+     "signs": [
+      "STAR (SYMBOL) AVO FIRE DEPARTMENT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0079576-W",
+   "borough": "Bronx",
+   "street": "GRAND AVENUE",
+   "from": "BUCHANAN PLACE",
+   "to": "WEST 182 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.90656,
+       40.857716
+      ],
+      [
+       -73.906164,
+       40.858361
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0016963-N",
+   "borough": "Brooklyn",
+   "street": "77 STREET",
+   "from": "RIDGE BOULEVARD",
+   "to": "3 AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.031045,
+       40.6307
+      ],
+      [
+       -74.028364,
+       40.630062
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0086804-E",
+   "borough": "Bronx",
+   "street": "ST PETERS AVENUE",
+   "from": "MACLAY AVENUE",
+   "to": "ST RAYMONDS AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.847914,
+       40.840865
+      ],
+      [
+       -73.848938,
+       40.841637
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0052658-N",
+   "borough": "Queens",
+   "street": "JAMAICA AVENUE",
+   "from": "90 STREET",
+   "to": "89 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.855588,
+       40.692779
+      ],
+      [
+       -73.85469,
+       40.692885
+      ]
+     ],
+     "signs": [
+      "2 HMP 8AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0023096-W",
+   "borough": "Manhattan",
+   "street": "TRINITY PLACE",
+   "from": "CEDAR STREET",
+   "to": "LIBERTY STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.012003,
+       40.709331
+      ],
+      [
+       -74.011753,
+       40.709718
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0038883-W",
+   "borough": "Manhattan",
+   "street": "FREDERICK DOUGLASS BOULEVARD",
+   "from": "WEST 138 STREET",
+   "to": "WEST 137 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.945693,
+       40.817839
+      ],
+      [
+       -73.945423,
+       40.818208
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.945423,
+       40.818208
+      ],
+      [
+       -73.945416,
+       40.818217
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.945416,
+       40.818217
+      ],
+      [
+       -73.945236,
+       40.818464
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0158987-W",
+   "borough": "Manhattan",
+   "street": "PARK AVENUE",
+   "from": "EAST 50 STREET",
+   "to": "EAST 49 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.974608,
+       40.756627
+      ],
+      [
+       -73.974146,
+       40.757251
+      ]
+     ],
+     "signs": [
+      "3 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 10AM-4PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0082209-W",
+   "borough": "Queens",
+   "street": "106 STREET",
+   "from": "53 AVENUE",
+   "to": "MARTENSE AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.855297,
+       40.742345
+      ],
+      [
+       -73.854615,
+       40.741854
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0294158-E",
+   "borough": "Manhattan",
+   "street": "MADISON AVENUE",
+   "from": "EAST 96 STREET",
+   "to": "EAST 97 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.954083,
+       40.787193
+      ],
+      [
+       -73.953741,
+       40.78766
+      ]
+     ],
+     "signs": [
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0164168-S",
+   "borough": "Manhattan",
+   "street": "WEST 10 STREET",
+   "from": "WEST STREET",
+   "to": "WEEHAWKEN STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.010155,
+       40.733124
+      ],
+      [
+       -74.010275,
+       40.733111
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0317835-N",
+   "borough": "Brooklyn",
+   "street": "FOSTER AVENUE",
+   "from": "EAST 86 STREET",
+   "to": "EAST 87 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.913897,
+       40.643741
+      ],
+      [
+       -73.91379,
+       40.643809
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) MONDAY THURSDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0030204-E",
+   "borough": "Brooklyn",
+   "street": "CLERMONT AVENUE",
+   "from": "PARK AVENUE",
+   "to": "FLUSHING AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.971751,
+       40.697892
+      ],
+      [
+       -73.971393,
+       40.696172
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0325855-N",
+   "borough": "Manhattan",
+   "street": "EAST 87 STREET",
+   "from": "PARK AVENUE",
+   "to": "MADISON AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.957718,
+       40.781327
+      ],
+      [
+       -73.95733,
+       40.781164
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0043254-S",
+   "borough": "Brooklyn",
+   "street": "MONTGOMERY STREET",
+   "from": "UTICA AVENUE",
+   "to": "EAST NEW YORK AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.931544,
+       40.664299
+      ],
+      [
+       -73.929409,
+       40.664156
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY NOON-1:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0092488-S",
+   "borough": "Queens",
+   "street": "14 AVENUE",
+   "from": "144 PLACE",
+   "to": "PARSONS BOULEVARD",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.823408,
+       40.786727
+      ],
+      [
+       -73.822343,
+       40.786793
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0033101-N",
+   "borough": "Manhattan",
+   "street": "EAST 6 STREET",
+   "from": "AVENUE A",
+   "to": "AVENUE B",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.983932,
+       40.725509
+      ],
+      [
+       -73.981895,
+       40.72465
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11AM-12:30PM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.981895,
+       40.72465
+      ],
+      [
+       -73.981605,
+       40.724527
+      ]
+     ],
+     "signs": [
+      "NLZ (SYMBOL) LOADING ONLY MONDAY-FRIDAY 8AM-6PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0079703-N",
+   "borough": "Bronx",
+   "street": "NAPLES TERRACE",
+   "from": "KINGSBRIDGE AVENUE",
+   "to": "GODWIN TERRACE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.905266,
+       40.8799
+      ],
+      [
+       -73.905622,
+       40.880075
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.905622,
+       40.880075
+      ],
+      [
+       -73.906092,
+       40.880306
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9006198-N",
+   "borough": "Bronx",
+   "street": "EAST 143 STREET",
+   "from": "BROOK AVENUE",
+   "to": "WILLIS AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.917558,
+       40.811165
+      ],
+      [
+       -73.917201,
+       40.811044
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0076757-S",
+   "borough": "Queens",
+   "street": "35 AVENUE",
+   "from": "94 STREET",
+   "to": "95 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.87351,
+       40.752909
+      ],
+      [
+       -73.872596,
+       40.753088
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0032583-S",
+   "borough": "Manhattan",
+   "street": "WEST 4 STREET",
+   "from": "MERCER STREET",
+   "to": "BROADWAY",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.994282,
+       40.728378
+      ],
+      [
+       -73.99509,
+       40.728776
+      ]
+     ],
+     "signs": [
+      "3 HMP COMMERCIAL VEHICLES ONLY MONDAY-FRIDAY 8AM-6PM",
+      "2 HMP MONDAY-FRIDAY 6PM-10PM SATURDAY 8AM-10PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0167471-W",
+   "borough": "Brooklyn",
+   "street": "ALBANY AVENUE",
+   "from": "LINCOLN PLACE",
+   "to": "EASTERN PARKWAY",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.939399,
+       40.670195
+      ],
+      [
+       -73.939468,
+       40.66946
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0126844-N",
+   "borough": "Brooklyn",
+   "street": "85 STREET",
+   "from": "DYKER PLACE",
+   "to": "7 AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.02224,
+       40.620141
+      ],
+      [
+       -74.021743,
+       40.619837
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0042799-E",
+   "borough": "Brooklyn",
+   "street": "AMBOY STREET",
+   "from": "NEWPORT STREET",
+   "to": "LOTT AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.911845,
+       40.658926
+      ],
+      [
+       -73.911451,
+       40.65739
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0070161-S",
+   "borough": "Bronx",
+   "street": "EAST 141 STREET",
+   "from": "ST ANNS AVENUE",
+   "to": "CYPRESS AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.916221,
+       40.808739
+      ],
+      [
+       -73.915429,
+       40.808403
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0291307-S",
+   "borough": "Staten Island",
+   "street": "ARTHUR KILL ROAD",
+   "from": "DRUMGOOLE ROAD WEST",
+   "to": "RICHMOND AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.171295,
+       40.561236
+      ],
+      [
+       -74.171552,
+       40.561313
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0091144-E",
+   "borough": "Queens",
+   "street": "133 STREET",
+   "from": "134 STREET",
+   "to": "BOOTH MEMORIAL AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.831209,
+       40.748612
+      ],
+      [
+       -73.831215,
+       40.748576
+      ],
+      [
+       -73.831221,
+       40.748541
+      ],
+      [
+       -73.831225,
+       40.748505
+      ],
+      [
+       -73.831228,
+       40.74847
+      ],
+      [
+       -73.83123,
+       40.748434
+      ],
+      [
+       -73.831231,
+       40.748398
+      ],
+      [
+       -73.831231,
+       40.748363
+      ],
+      [
+       -73.83123,
+       40.748327
+      ],
+      [
+       -73.831227,
+       40.748291
+      ],
+      [
+       -73.831224,
+       40.748256
+      ],
+      [
+       -73.831219,
+       40.74822
+      ],
+      [
+       -73.831213,
+       40.748185
+      ],
+      [
+       -73.831206,
+       40.74815
+      ],
+      [
+       -73.831198,
+       40.748114
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0331044-N",
+   "borough": "Queens",
+   "street": "BEACH CHANNEL DRIVE",
+   "from": "BEACH 51 STREET",
+   "to": "BEACH 54 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.783037,
+       40.595259
+      ],
+      [
+       -73.783621,
+       40.595219
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0064232-W",
+   "borough": "Queens",
+   "street": "FARMERS BOULEVARD",
+   "from": "LINDEN BOULEVARD",
+   "to": "BAISLEY BOULEVARD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.76247,
+       40.691662
+      ],
+      [
+       -73.762432,
+       40.691371
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "REAL TIME PUBLIC INFORMATION BOX (FOR FULL TIME BUS STOPS)"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.762432,
+       40.691371
+      ],
+      [
+       -73.762395,
+       40.691078
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "REAL TIME PUBLIC INFORMATION BOX (FOR FULL TIME BUS STOPS)",
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.762395,
+       40.691078
+      ],
+      [
+       -73.762374,
+       40.690915
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0079153-W",
+   "borough": "Bronx",
+   "street": "MOHEGAN AVENUE",
+   "from": "EAST 180 STREET",
+   "to": "EAST 179 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.884476,
+       40.844401
+      ],
+      [
+       -73.883524,
+       40.84552
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0081620-E",
+   "borough": "Queens",
+   "street": "92 STREET",
+   "from": "53 AVENUE",
+   "to": "54 AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.870888,
+       40.738714
+      ],
+      [
+       -73.870621,
+       40.738029
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0132676-W",
+   "borough": "Brooklyn",
+   "street": "CROPSEY AVENUE",
+   "from": "BAY 52 STREET",
+   "to": "BAY 53 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.986597,
+       40.583648
+      ],
+      [
+       -73.986566,
+       40.583556
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.986566,
+       40.583556
+      ],
+      [
+       -73.986488,
+       40.583326
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.986488,
+       40.583326
+      ],
+      [
+       -73.986455,
+       40.583225
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.986455,
+       40.583225
+      ],
+      [
+       -73.986406,
+       40.583082
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0043017-N",
+   "borough": "Brooklyn",
+   "street": "HERKIMER STREET",
+   "from": "KINGSTON AVENUE",
+   "to": "ALBANY AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.941272,
+       40.679228
+      ],
+      [
+       -73.938504,
+       40.679078
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8AM-9:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9002909-E",
+   "borough": "Bronx",
+   "street": "BALCOM AVENUE",
+   "from": "DEWEY AVENUE",
+   "to": "SCHLEY AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.826479,
+       40.821689
+      ],
+      [
+       -73.826625,
+       40.821863
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0149941-E",
+   "borough": "Queens",
+   "street": "FRANCIS LEWIS BOULEVARD",
+   "from": "169 STREET",
+   "to": "25 AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.796655,
+       40.773695
+      ],
+      [
+       -73.796644,
+       40.773689
+      ]
+     ],
+     "signs": [
+      "MOON & STARS (SYMBOLS) NO STANDING 10PM-5AM ALL DAYS"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.796644,
+       40.773689
+      ],
+      [
+       -73.796478,
+       40.773603
+      ]
+     ],
+     "signs": [
+      "MOON & STARS (SYMBOLS) NO STANDING 10PM-5AM ALL DAYS",
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0067919-S",
+   "borough": "Queens",
+   "street": "NEWTOWN AVENUE",
+   "from": "30 STREET",
+   "to": "31 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.921304,
+       40.768355
+      ],
+      [
+       -73.921167,
+       40.768145
+      ]
+     ],
+     "signs": [
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM",
+      "2 HMP 9AM-7PM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.921167,
+       40.768145
+      ],
+      [
+       -73.920983,
+       40.76786
+      ]
+     ],
+     "signs": [
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.920983,
+       40.76786
+      ],
+      [
+       -73.920831,
+       40.767626
+      ]
+     ],
+     "signs": [
+      "2 HMP 9AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM",
+      "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0179245-E",
+   "borough": "Queens",
+   "street": "LINDEN PLACE",
+   "from": "NORTHERN BOULEVARD",
+   "to": "CARLTON PLACE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.830158,
+       40.763528
+      ],
+      [
+       -73.830244,
+       40.763368
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028223-S",
+   "borough": "Brooklyn",
+   "street": "ALBEMARLE ROAD",
+   "from": "EAST 18 STREET",
+   "to": "EAST 19 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.962606,
+       40.646963
+      ],
+      [
+       -73.961664,
+       40.647068
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0044589-E",
+   "borough": "Brooklyn",
+   "street": "WILSON AVENUE",
+   "from": "NOLL STREET",
+   "to": "FLUSHING AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.93112,
+       40.703811
+      ],
+      [
+       -73.930559,
+       40.703512
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0162252-N",
+   "borough": "Brooklyn",
+   "street": "BUTLER STREET",
+   "from": "FOURTH AVENUE",
+   "to": "THIRD AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.983687,
+       40.680917
+      ],
+      [
+       -73.982564,
+       40.680481
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9AM-10:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.982564,
+       40.680481
+      ],
+      [
+       -73.982437,
+       40.680432
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.982437,
+       40.680432
+      ],
+      [
+       -73.981785,
+       40.680179
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9AM-10:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.981785,
+       40.680179
+      ],
+      [
+       -73.981389,
+       40.680025
+      ]
+     ],
+     "signs": [
+      "TRUCK (SYMBOL) TRUCK LOADING ONLY 6AM-9PM EXCEPT SUNDAY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0076603-E",
+   "borough": "Queens",
+   "street": "92 STREET",
+   "from": "37 AVENUE",
+   "to": "ELMHURST AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.874962,
+       40.75073
+      ],
+      [
+       -73.874848,
+       40.750104
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0075706-N",
+   "borough": "Queens",
+   "street": "41 AVENUE",
+   "from": "68 STREET",
+   "to": "67 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.897788,
+       40.744538
+      ],
+      [
+       -73.896911,
+       40.744622
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0127190-W",
+   "borough": "Brooklyn",
+   "street": "21 AVENUE",
+   "from": "61 STREET",
+   "to": "62 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.981623,
+       40.617241
+      ],
+      [
+       -73.981927,
+       40.616948
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0064331-S",
+   "borough": "Queens",
+   "street": "104 AVENUE",
+   "from": "197 STREET",
+   "to": "198 STREET",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.760722,
+       40.708271
+      ],
+      [
+       -73.760488,
+       40.708327
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0033716-W",
+   "borough": "Manhattan",
+   "street": "10 AVENUE",
+   "from": "WEST 40 STREET",
+   "to": "WEST 41 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.99652,
+       40.758386
+      ],
+      [
+       -73.996147,
+       40.758898
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0049241-W",
+   "borough": "Queens",
+   "street": "67 PLACE",
+   "from": "70 AVENUE",
+   "to": "OTTO ROAD",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.887447,
+       40.706006
+      ],
+      [
+       -73.886953,
+       40.704784
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0091174-N",
+   "borough": "Queens",
+   "street": "MAPLE AVENUE",
+   "from": "FRAME PLACE",
+   "to": "MAIN STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.829988,
+       40.754811
+      ],
+      [
+       -73.829354,
+       40.755046
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9AM-10:30AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.829354,
+       40.755046
+      ],
+      [
+       -73.828671,
+       40.7553
+      ]
+     ],
+     "signs": [
+      "2 HMP 8:30AM-7PM EXCEPT SUNDAY",
+      "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.828671,
+       40.7553
+      ],
+      [
+       -73.828465,
+       40.755377
+      ]
+     ],
+     "signs": [
+      "NO PARKING 7AM-7PM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.828465,
+       40.755377
+      ],
+      [
+       -73.828308,
+       40.755435
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0168910-W",
+   "borough": "Brooklyn",
+   "street": "AUTUMN AVENUE",
+   "from": "LINDEN BOULEVARD",
+   "to": "DUMONT AVENUE",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.866898,
+       40.670326
+      ],
+      [
+       -73.866588,
+       40.669077
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11AM-12:30PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0066405-E",
+   "borough": "Queens",
+   "street": "39 PLACE",
+   "from": "GREENPOINT AVENUE",
+   "to": "DEAD END",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.925976,
+       40.739676
+      ],
+      [
+       -73.926104,
+       40.739056
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0034556-W",
+   "borough": "Manhattan",
+   "street": "RIVERSIDE DRIVE",
+   "from": "WEST 95 STREET",
+   "to": "WEST 79 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.981222,
+       40.787699
+      ],
+      [
+       -73.981141,
+       40.788511
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0282231-E",
+   "borough": "Brooklyn",
+   "street": "WEST 8 STREET",
+   "from": "AVENUE X",
+   "to": "86 STREET",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.978459,
+       40.592648
+      ],
+      [
+       -73.978523,
+       40.592385
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0043331-N",
+   "borough": "Brooklyn",
+   "street": "JEFFERSON AVENUE",
+   "from": "MALCOLM X BOULEVARD",
+   "to": "PATCHEN AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.9296,
+       40.685681
+      ],
+      [
+       -73.926685,
+       40.686017
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0293502-N",
+   "borough": "Brooklyn",
+   "street": "BELMONT AVENUE",
+   "from": "POWELL STREET",
+   "to": "JUNIUS STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.903438,
+       40.669503
+      ],
+      [
+       -73.902958,
+       40.669576
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0037786-W",
+   "borough": "Manhattan",
+   "street": "PARK AVENUE",
+   "from": "EAST 94 STREET",
+   "to": "EAST 93 STREET",
+   "side": "W",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.954008,
+       40.784636
+      ],
+      [
+       -73.95355,
+       40.785267
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 9AM-10:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0126968-S",
+   "borough": "Brooklyn",
+   "street": "68 STREET",
+   "from": "MADELINE COURT",
+   "to": "RIDGE BOULEVARD",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -74.0283,
+       40.63743
+      ],
+      [
+       -74.027769,
+       40.637265
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0113599-S",
+   "borough": "Bronx",
+   "street": "EAST 195 STREET",
+   "from": "MARION AVENUE",
+   "to": "DECATUR AVENUE",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.889499,
+       40.864912
+      ],
+      [
+       -73.889372,
+       40.864902
+      ],
+      [
+       -73.889249,
+       40.864879
+      ],
+      [
+       -73.889131,
+       40.864841
+      ],
+      [
+       -73.889022,
+       40.864791
+      ],
+      [
+       -73.888923,
+       40.864729
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0037308-S",
+   "borough": "Manhattan",
+   "street": "WEST 84 STREET",
+   "from": "COLUMBUS AVENUE",
+   "to": "CENTRAL PARK WEST",
+   "side": "S",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.970327,
+       40.783939
+      ],
+      [
+       -73.97108,
+       40.784257
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.97108,
+       40.784257
+      ],
+      [
+       -73.97134,
+       40.784367
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.97134,
+       40.784367
+      ],
+      [
+       -73.971726,
+       40.784529
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.971726,
+       40.784529
+      ],
+      [
+       -73.971888,
+       40.784598
+      ]
+     ],
+     "signs": [
+      "NO PARKING ANYTIME",
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.971888,
+       40.784598
+      ],
+      [
+       -73.972787,
+       40.784977
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.972787,
+       40.784977
+      ],
+      [
+       -73.97316,
+       40.785134
+      ]
+     ],
+     "signs": [
+      "NO STANDING ANYTIME"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0067474-N",
+   "borough": "Queens",
+   "street": "QUEENS BOULEVARD",
+   "from": "35 STREET",
+   "to": "34 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.930626,
+       40.744587
+      ],
+      [
+       -73.930301,
+       40.74455
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY (SUPERSEDED BY PS-121BA)",
+      "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY",
+      "2 HMP 8AM-7PM EXCEPT SUNDAY"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.930301,
+       40.74455
+      ],
+      [
+       -73.930175,
+       40.744535
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "NO STANDING ANYTIME"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.930175,
+       40.744535
+      ],
+      [
+       -73.929819,
+       40.744494
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0028012-E",
+   "borough": "Brooklyn",
+   "street": "CONEY ISLAND AVENUE",
+   "from": "CATON AVENUE",
+   "to": "PARK CIRCLE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.971273,
+       40.648279
+      ],
+      [
+       -73.971272,
+       40.648276
+      ]
+     ],
+     "signs": [
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.971272,
+       40.648276
+      ],
+      [
+       -73.971242,
+       40.648171
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY THURSDAY SATURDAY MIDNIGHT-3AM",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW",
+      "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.971242,
+       40.648171
+      ],
+      [
+       -73.971087,
+       40.647641
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MOON & STARS (SYMBOLS) TUESDAY THURSDAY SATURDAY MIDNIGHT-3AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0057119-N",
+   "borough": "Queens",
+   "street": "84 DRIVE",
+   "from": "PARSONS BOULEVARD",
+   "to": "152 STREET",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.807795,
+       40.712679
+      ],
+      [
+       -73.807125,
+       40.712869
+      ]
+     ],
+     "signs": [
+      "NO STANDING SCHOOL DAYS 7AM-4PM",
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM"
+     ]
+    },
+    {
+     "line": [
+      [
+       -73.807125,
+       40.712869
+      ],
+      [
+       -73.806676,
+       40.712997
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0112830-N",
+   "borough": "Queens",
+   "street": "BEVERLY ROAD",
+   "from": "LEFFERTS BOULEVARD",
+   "to": "83 AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.831515,
+       40.707797
+      ],
+      [
+       -73.831146,
+       40.707694
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 10AM-11:30AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0076647-E",
+   "borough": "Queens",
+   "street": "92 STREET",
+   "from": "30 AVENUE",
+   "to": "31 AVENUE",
+   "side": "E",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.876939,
+       40.761626
+      ],
+      [
+       -73.876684,
+       40.760216
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0314886-N",
+   "borough": "Bronx",
+   "street": "EAST 172 STREET",
+   "from": "ST LAWRENCE AVENUE",
+   "to": "COMMONWEALTH AVENUE",
+   "side": "N",
+   "zones": [
+    {
+     "line": [
+      [
+       -73.868472,
+       40.832735
+      ],
+      [
+       -73.868008,
+       40.832798
+      ]
+     ],
+     "signs": [
+      "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM"
+     ]
+    }
+   ]
+  }
+ ]
+}
